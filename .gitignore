@@ -1,0 +1,30 @@
+# Genny-Core private archive — secrets & data exclusion list (written FIRST, before any pull)
+# Secrets / credentials — NEVER commit
+*.token
+*.key
+*.env
+.env*
+*secret*
+*private-jwk*
+credentials*
+*.pem
+*.p12
+# Identity & runtime state — NEVER commit
+identities/
+state/
+sessions/
+chrome-*/
+# Dependencies & environments
+node_modules/
+venv/
+.venv/
+# Model artifacts & data — NEVER commit
+*.gguf
+*.safetensors
+*.sqlite3
+*.jsonl
+# Backups, logs, caches
+*.bak
+*.log
+__pycache__/
+*.pyc
