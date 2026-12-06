@@ -1,0 +1,19 @@
+model: mlx-community/Qwen3-8B-4bit
+data: /Users/seneca/.genny/training/datasets/batch1-slice-v0.1
+train: true
+fine_tune_type: lora
+mask_prompt: true
+batch_size: 2
+iters: 550
+learning_rate: 2.0e-5
+max_seq_length: 1024
+lora_layers: 16
+lora_parameters:
+  rank: 16
+  scale: 20.0
+  dropout: 0.0
+steps_per_report: 25
+steps_per_eval: 182
+val_batches: 10
+adapter_path: /Users/seneca/.genny/training/runs/batch1/adapter
+seed: 1101
