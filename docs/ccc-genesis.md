@@ -55,6 +55,21 @@ when the home runtime is down, and that voice is fine for conversation —
 but an elicitation, a face pick, or a mint answered by the fallback is
 void, whoever fired it. A person cannot be founded by their understudy.
 
+The fallback's own design is deliberately narrow, and its limits are
+part of the protocol. It is a cloud speech chain — speech in, a cloud
+model, speech out — that answers only while the identity's home is
+unreachable, so that a person is never simply *absent* because a
+machine is off. Three limits bind it. **Provenance:** every answer it
+gives is stamped as fallback-origin in the record, distinguishable from
+a primary-path turn forever — nothing it says can later be mistaken
+for the identity speaking from home. **Authority:** it holds none of
+the identity's constitutive powers; beyond the void rule above, it
+cannot mint, attest, alter canon, or establish facts — its
+improvisations are conversation, and the consistency check treats them
+as such. **Scope:** it is a continuity courtesy, not a second home —
+when the primary path returns, the fallback stands down, and the
+record shows exactly which turns were whose.
+
 Elicitation also has an epistemic fence: **it carries voice, never
 facts.** What an identity improvises in first conversation — a birth
 date, a hometown, a biography detail — is struck, not adopted. Anchor

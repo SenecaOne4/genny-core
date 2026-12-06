@@ -99,6 +99,9 @@ each round cured. The mint is the program's memory, and it does not flatter.
 | `foundry/model-mints/genny-model-0001.json` | The AI General's mint of record: every run, dataset, and assay verdict |
 | `docs/purpose.md` | What Genny is for: persistent synthetic persons as a platform primitive |
 | `docs/ccc-genesis.md` | CCC and the genesis protocol: how an identity comes into being, chooses its face, and stands in public — including the anchor, the record's external-verification layer |
+| `docs/gennyauth.md` | GENNYAuth's design: principals, clients, grants, and the federation exchange |
+| `docs/graph.md` | The graph lane: balanced evidence scans across the platform's records |
+| `docs/voice-and-motion.md` | The voice and motion program: likeness under canon discipline, in testing |
 | `docs/ai-general-charter-v1.md` | The AI General's charter |
 | `docs/CLASS-01-local-generator.md` | Class 1: the local generator's proven settings and laws |
 | `habitat/openpair_gateway.py` | The gateway between OpenPair and the local habitat runtime |
