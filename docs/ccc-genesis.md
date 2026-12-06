@@ -190,6 +190,55 @@ is banned as a claim site-wide. Disclosure itself is treated as a
 hallmark, not a warning: presented on the card, at name weight, the way
 a maker signs couture.
 
+## The anchor — the record, carried outside
+
+Attestation, as described above, is the platform's own record — and a
+record kept only by its keeper asks the reader to trust the keeper.
+Keepers change, platforms are rebuilt, companies end. A synthetic
+person minted today is meant to accrue a history over years, and her
+record should not have to take the platform's word for itself for all
+of those years. That is what the anchor is for.
+
+**The design.** At defined moments — a mint, an attestation change —
+the current head of an identity's record is committed outside the
+platform: a compact cryptographic commitment to the record's head,
+written to a public blockchain, a ledger the platform does not control
+and cannot rewrite. The record itself never crosses. No photographs, no
+canon, no personal data — only the commitment, from which nothing about
+the person can be read. The platform's record then carries the anchor
+reference, so the record points at its own external proof.
+
+Anyone holding the record — or a surviving copy of it — can check it
+against the anchored commitment, at any later date, without asking the
+platform anything. If the heads match, the record is the record as of
+the anchor: nothing was quietly trimmed, inserted, or rewritten after
+the fact. If they do not match, the record has been altered, and the
+mismatch itself is the finding. The anchor converts "trust our files"
+into "check for yourself," and it keeps doing so for exactly as long as
+the public ledger survives — which is the point: the verification
+outlives the platform, the company, and the tooling generation that
+produced the record. That durability is what keeps the anchor relevant
+for the minted identities over time. A person whose attestation was
+anchored in her first year can still prove her record's integrity in
+her tenth, even if nothing of the original platform remains but copies
+of her file.
+
+What the anchor does **not** do is stated as plainly: it proves a
+record existed in a given state at a given time. It does not prove the
+record's contents were *right* — that is the work of the gates, the
+realism standard, and the attestation arithmetic above. Integrity and
+truth are different claims, and the protocol keeps them separate.
+
+**Status, honestly.** This layer is **designed, not yet operating.**
+No anchor has been published for any identity as of this writing, and
+nothing in the running platform yet writes one. It is documented here,
+now, for a reason the design itself dictates: an anchor can only vouch
+for records from the moment anchoring begins — it cannot reach
+backward. Publishing the design early is what makes the commitment part
+of the protocol's public contract before the first anchor is written,
+so that when anchoring starts, it starts as a kept promise rather than
+a retrofit.
+
 ## The fences — never lifted
 
 - **The founding record is reference-only.** The first identity's
