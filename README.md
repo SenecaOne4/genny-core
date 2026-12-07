@@ -68,9 +68,11 @@ The program's discipline:
 
 Honesty is the point of the record: as of the latest entry, the current
 artifacts **fail** the assay and serve nothing. The failures are named in the
-mint — citation-label fidelity, a mis-framed retainer anchor in the training
-data (since corrected at the source), repetition collapse — alongside what
-each round cured. The mint is the program's memory, and it does not flatter.
+mint — citation labels now attempted but not yet faithful, a retainer gate a
+corrective dataset round did not yet make hold, an arithmetic total off by a
+round thousand — alongside what each round cured: the mis-framed retainer
+anchor was corrected at the source, and the repetition collapse is gone. The
+mint is the program's memory, and it does not flatter.
 
 ## Security discipline
 
