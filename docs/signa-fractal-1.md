@@ -87,3 +87,366 @@ as an opaque 32-byte input and defines only what is derived FROM it. The
 one alignment note: the fold's genesis is the document's own digest, so
 the fractal lineage starts at the document checksum — which is the
 lineage-per-document framing in Seneca's ruling, not a deviation from it.
+
+## 6. The border family — Amendment A1 (Dec 8, 2026, Seneca's interweave ruling)
+
+Seneca's ruling: when the seal strikes, its filaments come out, touch the
+page's border, and interweave with it — the border's guilloche lines are
+the SAME UNBROKEN LINES as the seal's, the filament colors running through
+the page. The border is one derivation with the seal, not furniture drawn
+around it; an unsigned document carries NO border (plain-paper doctrine —
+the border is seal-born).
+
+A1 is ADDITIVE: §§2–3 are untouched. Border nodes live in a disjoint path
+family — `"b"` and `"b/<k>"` — which can never collide with tree paths
+(they begin `0`). Same seed, same block() function, same word discipline.
+
+### 6.1 Frame geometry (page space)
+
+The page is a rectangle of width W and height H in the renderer's units.
+
+- Frame center-line: the rectangle inset by `0.045 × W` from every edge.
+- Band depth: `D = 0.028 × W`. Guilloche lines oscillate inside the band
+  around the center-line.
+- Perimeter parameter `t ∈ [0, 1)`: arc length along the center-line
+  rectangle, starting at its top-left corner, proceeding clockwise
+  (top edge left→right, right edge down, bottom edge right→left, left
+  edge up). A line's point at `t` is the center-line point displaced along
+  the local outward normal by the line's offset at `t`. Every border line
+  is CLOSED (t wraps) — one unbroken line around the page.
+
+### 6.2 Line derivation
+
+Line count from block("b"): `L = lerp(W0, 5, 8)` lines, k = 0..L−1,
+each from block("b/" + k):
+
+| Word | Parameter | Mapping |
+|------|-----------|---------|
+| W1 | mean offset in band | (unit(W1) − 0.5) × D × 0.55 |
+| W2 | phase direction | +1 if W2 even, −1 if W2 odd |
+| W3 | undulations per circuit | lerp(W3, 24, 40) |
+| W4 | phase | unit(W4) × 2π |
+| W5 | amplitude; radiance | A = (0.30 + 0.70 × unit(W5)) × D × 0.30; radiance per §3 |
+| W6 | hue drift | (unit(W6) − 0.5) × 24° around the filament base hue |
+
+Offset of line k at t:
+`off_k(t) = mean_k + A_k × sin(dir_k × 2π × M_k × t + φ_k)`.
+
+### 6.3 The interweave (seal → border continuity)
+
+The seal is placed in page space: center C, radius R (the signer's
+placement; the derivation consumes it). In seal space the tree renders
+upright, root at C, root length `0.40 × R`, root angle −90°.
+
+For each depth-1 branch i (path `"0/i"`), let E_i be its endpoint and
+θ_i its terminal direction (the direction of its final curve segment).
+The CONTINUATION is the ray from E_i along θ_i, extended until it meets
+the frame center-line rectangle at point M_i, with perimeter parameter
+t_i. On arrival the filament JOINS the border: let k* be the border line
+whose offset at t_i is nearest zero (the center-line). The filament is
+drawn continuing along line k*'s own curve for exactly one undulation —
+t from t_i to t_i + 1/M_k* — in the filament's depth-1 color and width,
+over the line's base rendering. The filament's color thus runs into the
+border system at a derived point, on a derived line, for a derived span:
+the border is the seal's linework continued, and a copier must reproduce
+the whole derivation — seed, tree, frame, and joins — to fake it.
+
+### 6.4 Presentation law (verify surface)
+
+The performance shows the derivation in its own order: the figure grows
+from the seal's heart; the continuations run out to the frame; the border
+lines complete as the filaments arrive. Before the seal strikes — and on
+any unsealed document — there is no border, no filament, no emblem:
+plain paper.
+
+## 7. The orbit family — Amendment A2 (Dec 8, 2026, Seneca's Buddhabrot ruling)
+
+Seneca's ruling: the growth's DRAWING as a branching tree is rejected —
+three times killed. The figure of record is an ORBIT-DENSITY render
+(Buddhabrot class): dense, luminous, volumetric, in the seal's own inks.
+The derivation discipline is unchanged (seed + path + block); A2 adds the
+orbit path family `"o/<i>"` and supersedes §6.3's continuation SOURCE
+(the join rule — line k*, one undulation, filament color — is unchanged).
+
+### 7.1 Candidate stream
+
+Slot i (i = 0, 1, 2, …) contributes four candidate constants from
+block("o/" + i), word pairs (W0,W1), (W2,W3), (W4,W5), (W6,W7):
+
+    cx = −1.75 + unit(wa) × 2.2
+    cy = −1.05 + unit(wb) × 2.1
+
+A candidate is KEPT when its Mandelbrot orbit (z₀ = 0, z ← z² + c) escapes
+(|z|² > 4) at iteration e with 8 ≤ e ≤ 300. Slots run in order until 1500
+orbits are kept. Each kept orbit plots its iterates from iteration 1,
+capped at 110 points, and is accumulated together with its conjugate
+orbit (the set is conjugate-symmetric; the mirror is equally a sample).
+
+### 7.2 Channels
+
+By escape iteration: e < 45 → cyan · 45 ≤ e < 110 → violet · e ≥ 110 →
+green — the seal's own guilloche inks, accumulated as separate density
+channels and tonemapped per channel (density becomes light; where the
+channels saturate together the figure whites at the core). Placement:
+the plane window [−2.05, 0.7] × [−1.25, 1.25] maps onto the seal disc,
+aspect preserved — a presentation constant, identical on every surface
+that renders the figure at seal scale.
+
+### 7.3 Continuations (superseding §6.3's source)
+
+The continuation filaments are the first L kept orbits in slot order
+(L = the §6.2 line count). Each filament's direction is its orbit's exit
+direction: the angle of the final iterate, in page space, measured from
+the figure's center. The ray runs from the figure's edge along that
+direction to the frame center-line; the §6.3 join (nearest-offset line
+k*, one undulation, the filament's channel color) applies unchanged.
+
+### 7.4 Standing of the tree
+
+§§2–3 remain the derivation for node-addressed elements. The tree as a
+DRAWN FIGURE is retired on SIGNA surfaces: no surface renders the growth
+as branching lines. What grows is the density figure; what reaches the
+border is the filaments; what completes is the border — one derivation,
+three acts.
+
+## 8. The wiring — Amendment A3 (Dec 8, 2026, Seneca's settled law; SUPERSEDES §7)
+
+Seneca's correction, final form: the Buddha framing is withdrawn (it was
+an example, not a spec). The seed is only the means; it is judged by one
+criterion — the GUILLOCHE it produces must be beautiful, and the beauty
+standard is the master artwork's own deep concentric wiring. §7's orbit
+family is withdrawn (it shipped on the verify page for under an hour as
+v0.13; no document ever carried it). The growth is THREE ACTS, one
+derivation:
+
+### 8.1 Act 1 — the wiring (family "g")
+
+Concentric woven bands blooming from the center outward. Bands:
+`B = 4 + (W0 of block("g") mod 2)`. Band b: center radius
+`Rb = 34 + 19b` (seal units, center = the seal's heart, disc radius 130);
+lines `Lb = lerp(W0, 5, 9)` from block("g/<b>"); undulations
+`M = lerp(W3, 42, 83)`; band phase φ₀ = unit(W4) × 2π. Line j, from
+block("g/<b>/<j>"): amplitude `A = (0.35 + 0.65 × unit(W5)) × 6.2`;
+phase `φj = φ₀ + j × (2π/Lb) + unit(W4) × 0.6` (the even interleave is
+the weave); the line is the closed curve
+`r(θ) = Rb + A × sin(Mθ + φj)`. Color: the band's ink from the seal's
+palette (green → teal → violet → blue → cyan, inner to outer); hairline
+widths and radiance from the line's words; a blurred under-copy is the
+bloom. Bands form in order, center out — the settled state is the seal's
+full concentric wiring, continuous with the master beneath it.
+
+### 8.2 Act 2 — the corona (family "c")
+
+At the wiring's edge the growth thins to its extremities: 
+`N = 90 + (W1 of block("c") mod 40)` spider filaments. Filament i, from
+block("c/<i>"): angle = unit(W0) × 2π; start radius 110 + unit(W1) × 12;
+ink = the channel palette by W2 mod 3; curl = (unit(W7) − 0.5) × 14;
+radiance from W5. Each filament is a hairline (the thinnest, dimmest
+register) running from the outer band's rim to an ACTUAL END POINT: its
+meeting point with the frame, where it joins border line k* under the
+§6.3 rule and ends ON that line's curve. The filament's path is the
+quadratic Bézier from its start point S to its end point E whose
+control point is midpoint(S, E) + perp × curl, where perp is the unit
+perpendicular of (E − S) and curl is in seal units (the curve's own
+deviation is ≈ curl/2 — a gentle bow, as built in the verify renderer;
+confirmed against Beam's degrees reading Dec 8, 2026: the text stands
+as units, not degrees).
+
+### 8.3 Act 3 — the border forms from the ends
+
+The §6 border lines are drawn in 48 perimeter segments per line. A
+segment lights when a corona filament lands in its perimeter window;
+segments no filament reaches complete in a final sweep, in perimeter
+order. The borderline's fullness is therefore made of the filaments
+arriving — dense concentric beauty at the heart, thinning outward to
+the faintest colored ends, and the ends gather as the border.
+
+§6.4's presentation law is amended accordingly (the tree wording in
+§6.3–6.4 is read under A3: continuations are the corona filaments of
+§8.2, whose source supersedes the tree endpoints and the orbit exits
+alike).
+
+## 10. Amendment A4 — signer settings (Dec 8, 2026, Seneca's settings)
+
+Seneca added two signer settings — FILAMENT DENSITY and BORDER
+FILAMENT DENSITY — joining the signer-settings gate set (placement,
+size, seal-center opacity, filament opacity): "these dynamics make it
+a real human considered seal — a true signa." Ruled at Sentinel's
+chair, the same day:
+
+A signer setting is an INPUT to the derivation — chosen by the signer
+before the strike and recorded in the anchored record — never a render
+knob turned afterward. A knob turned later would let one record
+present different figures, and the figure would stop being evidence.
+
+- RECORDING: when a signer chooses densities, the issuing signature's
+  facts carry `facts.settings = {filament_density, border_density}`.
+  The facts sit inside the entry hash, so the settings are as
+  tamper-evident as the signer name; the doc_hash fold is unchanged.
+- DERIVATION: for a record carrying facts.settings, the counts come
+  from the settings, not the hash remainders — the corona count
+  N = filament_density exactly (the block("c") W1 remainder is retired
+  for the count; it still shapes start radii), and the border line
+  count L = border_density exactly (retiring §6.1's lerp for the
+  count). Every other parameter derives as before. A verifier reads
+  the record's settings and derives the identical figure.
+- BOUNDS (spec-level, so no record can make a verifier hang):
+  filament_density ∈ [40, 200]; border_density ∈ [4, 12]. A record
+  carrying out-of-bounds settings is invalid at issue (400).
+- LEGACY: records without facts.settings — everything anchored before
+  this amendment — derive under the original rules forever. The rule
+  is keyed on the record's own facts (the alg-agility pattern of Spec
+  v0.2), so signa-fractal-1 is not re-minted.
+- CLASSES: densities are DERIVATION-class (they change the figure).
+  Seal-center opacity and filament opacity are PRESENTATION-class —
+  a surface may record them in facts.settings as part of the
+  considered seal, and verifiers may honor or normalize them without
+  breaking conformance. Placement and size are the document's own
+  geometry, already surface facts.
+
+### 10.1 Parameters of record + the signer's gate (Dec 8, 2026)
+
+Per Seneca's ruling (Dec 8, 2026, 11:46 EST; desk v176), the desk's
+placement record carries three signer-set presentation parameters,
+persisted per signature and honored by the struck render:
+place_scale ∈ [0.6, 1.6] (the seal's size) · place_opacity ∈ [0.35, 1]
+(the SEAL CENTER — applied to the master layer only) · place_fo ∈
+[0.2, 1.6] (the FILAMENTS — the corona's field scalar and the seal
+rays' group opacity). All three are presentation scalars in §6.5's
+sense; no derivation input moves. If the verify surface ever renders a
+desk document's figure, these are the parameters of record for what
+the signer set; the desk's payloads carry them on every area.
+
+THE SIGNER'S GATE (doctrine, same ruling): nothing anchors for a
+signer who has not seen the signature placed. Seneca closed the
+Williams backfill himself on exactly that ground (reported by Beam,
+Dec 8, 2026) — the backfill's park is therefore not a scheduling hold:
+each signature anchors only after its signer has seen it placed.
+
+## Roadmap — future upgrades (recorded Dec 8, 2026, 11:49 EST, Seneca)
+
+Future roadmap, NOT a build order; the current gate work stands
+unchanged. Recorded so future work finds them where the spec lives.
+Beam holds the same list for the desk/product side.
+
+1. RECTANGULAR SEALS — future seals present in rectangular form
+   alongside the round.
+2. EDITABLE INFORMATION AROUND THE SEAL — the signer can change the
+   information carried around the seal for a different use (his
+   example: "say I want to add a different license number for
+   something else").
+3. DIFFERENT GEOMETRIC SHAPES AS THE CENTER — the seal's center
+   geometry varies, beyond the current opal disc.
+4. THIRD-DIMENSIONAL FILAMENTS — the filaments weave IN AND OUT of
+   the two-dimensional document as they run to the border: a 3D effect
+   on a flat page, whose depth reads through the filaments'
+   BRIGHTNESSES (the over/under read rides on brightness).
+
+## 9. Annex — desk-surface combination of record (Beam v168, Dec 8, 2026)
+
+Ruled at Sentinel's chair (Dec 8, 2026): Beam's interweave construction,
+live on the Lux desk from v168, is recorded here as a DESK-SURFACE
+COMBINATION OF RECORD — not the canonical border derivation (which
+remains §6 + §8). It is deterministic from (doc_hash, path) plus the
+desk's page geometry, and this annex preserves it so every desk-issued
+document remains verifiable forever. Canonical status is revisited only
+by a future amendment (A4 or a fractal-2 mint), spec first, renders
+after — two derivations are never both canonical.
+
+Construction (Beam's report, verbatim substance): on a signed document,
+the seal's strings continue unbroken into the frame band and weave along
+it. All parameters come from the string node's own block (paths as
+shipped: page gen1 "0/0".."0/169", gen2 "0/170".."0/339"). Page geometry
+(desk surface constants): 850×1100 page space, frame band = rounded
+rect, inset 28, corner radius 24, halo truncation 200 units.
+
+- REACH: a string continues iff its ray from the seal's placed center
+  reaches the frame band within its W2 length (+40 units of tangent
+  grace) AND its W5 intensity ≥ 0.55. Non-reaching strings truncate at
+  200 units (the seal's own halo); no filament crosses the page
+  decoratively.
+- THE RUN: from the band entry point, the line follows the band contour
+  for an arc of perimeter × (0.05 + 0.17 × unit(W2)); travel direction
+  from the sign of unit(W1) (≥ 0.5 clockwise); weave across the track =
+  sin(W4 phase + traveled × W3 cycles × 2π) × 9 units, cycles =
+  lerp(W3, 3, 11); stroke keeps the string's hue (base + W6 drift) and
+  brightens ×2.2 (cap 0.5) — presence from density (126 runs on the
+  replica's doc 1).
+- The travelling light reaches the border run last (its data-fr is
+  1.00, the string's own W4 phase) — light runs out the filament and
+  into the border.
+
+SUPERSESSION (Dec 8, 2026, later the same morning): the desk RETIRED
+the v168 combination in favor of Amendment A1 as written (desk v170) —
+the border lines on desk-issued documents are now the §6 derivation
+(W = 850 page space: inset 38.25, D = 23.8), with §6.3 joins from the
+desk's depth-1 strings under the confirmed readings in §6.5 below. The
+v168 record above stands as history: it was live for about an hour as a
+disclosed desk combination, superseded openly, not silently swapped.
+
+CORRECTION (Beam, Dec 8, 2026, for this annex's accuracy): the v168
+runs never touched an issued document. They lived only in the Files
+view's screen recompute for about an hour (v168 → v170, same morning);
+the day's one issued PDF (the Gavin letter, pre-ruling, settled under
+the anchor HOLD) was built from the emblem build and its own seal
+render, before v168 existed. The annex therefore preserves a SCREEN
+construction's reproducibility — no desk-issued document carries it.
+Desk state of record: canonical §6 + §8 since v170 (circuits) and v172
+(corona as continuation source); the letter Seneca judges will carry
+the canonical border when he signs it.
+
+### 6.5 Confirmed implementation readings of §6.3 (Dec 8, 2026)
+
+Confirmed at Sentinel's chair on Beam's statement, for PROWL's peel:
+
+1. THE CROSSING SERVES AS M_i. Where a depth-1 string's drawn curve
+   crosses the frame center-line rectangle before its natural endpoint,
+   the FIRST crossing from the seal outward is its M_i — the line is
+   already there, and no separate ray segment is drawn. Where the
+   endpoint falls inside the frame, the continuation ray runs from E_i
+   along the terminal tangent to M_i, exactly as §6.3 states. Every
+   depth-1 string joins; there is no intensity gate.
+2. Presentation scalars are renderer-class: the join is drawn in the
+   filament's hue and core width at its end-segment alpha, brightened
+   by a fixed surface scalar; the base circuits render from the §3
+   radiance mapping under a surface scalar. The spec fixes the join's
+   span (one undulation of line k*), its line (k* by nearest offset),
+   and its color source (the filament's own) — brightness and base
+   opacity scalars are presentation, as elsewhere in this spec.
+3. Continuation SOURCE is surface-class: on desk documents, the seal's
+   own depth-1 strings (the desk's shipped figure); on the verify
+   performance, the §8.2 corona. The border lines (§6.1–6.2) and the
+   join rule are canonical and shared by both surfaces.
+   SUPERSEDED IN PART (Dec 8, 2026, desk v172): the desk adopted the
+   §8.2 corona as its continuation source entire — the tree strings no
+   longer cross the page on either surface. The border lines and the
+   join rule remain canonical and shared; the source is now the corona
+   on both surfaces. CURRENT STATE (confirmed by Beam, Dec 8, 2026):
+   the surfaces stand CONVERGED on families "b" + "c" entire — desk
+   v172/v173 and the verify performance draw the same derivation; the
+   strings-here / corona-there split above is history.
+
+### 6.6 The preview seed (rehearsal states) — named Dec 8, 2026
+
+The struck system's seed is the signing event's doc_hash, which cannot
+exist before the strike. For the placement step — where the signer
+moves the seal and the system must already live at its position — a
+surface MAY render the true construction under the PREVIEW SEED:
+
+    preview_seed = SHA-256( utf8("signa-preview:" + doc_ref) )
+
+where doc_ref is the surface's own document reference string (the
+desk's doc_ref is "<job_slug>:<doc_id>", as shipped in desk v171).
+Parameters derive from the preview seed exactly as from a doc_hash;
+only the geometry re-derives as the seal moves.
+
+Boundary: the preview is a REHEARSAL inside the signing flow only. It
+is never the document's figure, never anchored, and never shown on a
+public surface — on the verify surface an unstruck document shows
+nothing (plain paper). At the strike, the system recomputes from the
+record: the preview seed is discarded entire. (Count note, corrected
+Dec 8, 2026: the desk's v171 drag rendered a 90-of-340 subset of its
+tree field; since v172 the drag derives the corona family at the
+family's own count — 90 + (W1 of block("c") mod 40), the same
+population the struck document carries — so preview and strike are
+the same population, not a subset of it.)
