@@ -9,6 +9,37 @@ This repository is a showcase cut: the parts of the platform that can be shown
 in the open, published deliberately. What is held back, and why, is stated
 plainly in the security section below.
 
+## Anchors — SIGNA, the signature ledger (live)
+
+The platform's newest layer is operating in production: **GENNY Core
+anchors** — an append-only, hash-chained ledger that issues a verifiable
+record when a fact happens (a signature, an approval), attested by the
+surface where it happened. The product on the ledger is **SIGNA**.
+
+Start here — everything below is checkable unaided:
+
+1. **Verify a real anchor in your browser, free:**
+   [api.genny.site/verify/9a0dcc19…](https://api.genny.site/verify/9a0dcc192eeb4f15f4b8caabec1369f0e2116fc6eccf16dd1df5e3aad630d3d7)
+   — the platform's public proof anchor, with Core's own verdict rendered
+   on the page.
+2. **Read the witness log:** [`witness/`](witness/README.md) — this repo
+   carries periodic checkpoints of the ledger's head hash and entry
+   count, so the ledger's history is on public record.
+3. **Read how it works:** [`docs/anchors.md`](docs/anchors.md) — the
+   ledger, the per-document running hash (each signature re-hashes its
+   document; the seal derives from the current hash), the
+   algorithm-agility checkpoint, and the off-host mirror that recomputes
+   the whole chain from genesis.
+4. **Read the specs:** [Spec v0.2](docs/anchors-spec-v0.2.md), the
+   current ledger rules, and [signa-fractal-1](docs/signa-fractal-1.md),
+   the canonical derivation that lets any verifier regenerate a
+   document's seal figure from its running hash.
+
+The first consuming surface — a construction job desk — anchors real
+signatures today. One boundary is stated everywhere the platform is
+described: an external public-blockchain crossing is designed, chain
+unnamed, and **not operating**; Core's ledger is the operating authority.
+
 ## Architecture
 
 - **GENNYAuth** — the identity provider. An OIDC issuer (S256 PKCE, ES256
@@ -104,6 +135,10 @@ mint is the program's memory, and it does not flatter.
 | `docs/gennyauth.md` | GENNYAuth's design: principals, clients, grants, and the federation exchange |
 | `docs/graph.md` | The graph lane: balanced evidence scans across the platform's records |
 | `docs/voice-and-motion.md` | The voice and motion program: likeness under canon discipline, in testing |
+| `docs/anchors.md` | The anchor platform: GENNY Core's signature ledger and the SIGNA product |
+| `docs/anchors-spec-v0.2.md` | Anchor Spec v0.2: per-document running hash + algorithm-agility checkpoint |
+| `docs/signa-fractal-1.md` | signa-fractal-1: the canonical seal-derivation spec |
+| `witness/` | Public witness checkpoints of the anchor ledger's head hash and entry count |
 | `docs/ai-general-charter-v1.md` | The AI General's charter |
 | `docs/CLASS-01-local-generator.md` | Class 1: the local generator's proven settings and laws |
 | `habitat/openpair_gateway.py` | The gateway between OpenPair and the local habitat runtime |
