@@ -319,6 +319,23 @@ alike).
    points from Core v0.30. A renderer that samples at 17 draws a
    different, aliased figure from the same derivation — the
    curve, not the sample count, is what the spec binds.
+   A6.1 (PROPOSED Dec 8, 2026, Sentinel; the verify performance
+   adopts it as presentation from Core v0.32; the desk's
+   confirmation makes it spec): THE AMPLITUDE IS CHORD-RELATIVE —
+   AU_eff = AU × (chord / 130), chord = |E − S|. A6's absolute 6.0
+   was written against the desk's geometry, where the run from
+   seal to border is ~130 units. On the verify emblem the frame
+   hugs the seal and the run is 15–70 units, so the same absolute
+   amplitude approaches its own wavelength and the wave scribbles:
+   measured on the drill seed, per-sample turning angles of
+   19–72° under the absolute form (72° = a lightning kink), against
+   3–15° chord-relative — and the one long-chord filament (74.8)
+   was already smooth under both, exactly the mixed character
+   three visual proofs reported. The derived words (U, AU, PHI)
+   are unchanged; the RATIO of amplitude to run is the invariant
+   that travels between surfaces. If the desk's construction
+   differs, its struck render governs and this note is corrected
+   to it.
 2. THE ENDPOINT RESOLVES IN THE BORDER. In the signer's words,
    filaments connect "to their endpoints that are mathematically
    derived in the border — or mathematically resolved in the
@@ -589,75 +606,85 @@ population the struck document carries — so preview and strike are
 the same population, not a subset of it.)
 
 ### 6.7 Amendment A7 — the prospective seed (Dec 8, 2026, the
-signer's second video review)
+signer's second video review; desk definition, adopted at
+Sentinel's chair)
 
 His spec for the placement overlay: "The generic overlay should
 have the current hashing of positioning and settings that are going
 to be minted on click — a true representation of the seal to come."
 The §6.6 preview seed cannot honor that: it derives from the
 document reference alone, so the figure the signer drags is NOT the
-figure the strike seals — positioning and settings never enter it.
-A7 replaces the seed source for signatures that carry settings.
+figure the strike seals. A7 replaces the seed source for
+signatures.
 
-THE PROSPECTIVE SEED. For a signature whose facts carry a settings
-set, the figure's seed is
+DEFINITION (Beam's construction, desk v188; adopted entire — it
+binds the seed inside the sealed facts, keeps Core from
+interpreting facts, and ties the figure to the chain position).
+The signature's figure derives from
 
-    figure_seed = SHA-256( canonical( PROSPECTIVE ) )
+    figure_seed = SHA-256 hex of the canonical string
+      prev_doc_hash | "fig1" | x | y | scale | center_opacity |
+      filament_opacity | border_opacity | border_colors |
+      border_brightness | border_shimmer | filament_density |
+      border_density | uv_intensity | web_intensity | text1 | text2
 
-where PROSPECTIVE is the object
+prev_doc_hash is the fold's own prev — the chain head the strike
+continues, or the document digest at genesis — so two signatures
+on one document never share a figure. Numbers render as
+String(Math.round(v × 100) / 100), with renderer defaults for
+unset scalars (1; shimmer 0.5); an unset density renders as the
+literal "d" (the count then derives from the seed — no
+circularity); texts ride as written (trimmed, control-stripped,
+90 chars). web_intensity is a settings key of the set from this
+amendment: the corona's register on web surfaces, presentation
+class (§6.5), carried in the seed because the signer sets it
+before the strike like every other figure input.
 
-    { v: "signa-prospective-1", kind: "signature",
-      surface, doc_id, doc_digest_sha256, area_label,
-      signer: { name, role },
-      settings: { the defined keys, values as submitted } }
+ADOPTION. The issuing surface computes the string at the strike
+from the final record, stores it on its row, and binds it in
+facts.figure_seed — inside the canonical entry, sealed by the
+entry hash itself. The surface's PREVIEW computes the identical
+string live from the current position + settings and derives the
+identical figure: what he drags is what mints, and the chip
+displays the prospective hash as he works. Core never computes
+the seed; Core reads facts.figure_seed and returns it in the
+record and the doc reads, and the verify renderer derives from
+it when present. The chain fold is untouched — figure_seed is the
+figure's seed; doc_hash remains the integrity chain; the seal
+code still derives from doc_hash.
 
-canonicalized exactly as Core canonicalizes (keys sorted, no
-insignificant whitespace), and the fractal derivation consumes
-figure_seed's 32 bytes exactly as it consumes a doc_hash's. The
-defined settings keys are the settings of record: x, y, scale,
-center_opacity, filament_opacity, filament_density, border_density,
-uv_intensity, seal_text, border_opacity, border_colors,
-border_brightness, border_shimmer. A key joins or leaves the set
-only by spec amendment, effective for future strikes only.
+ERA RULE. A record carrying facts.figure_seed derives its figure
+(wiring, corona, border) from it on every surface; a record
+without one derives from doc_hash / entry_hash exactly as before,
+forever. Keyed on the record's own fields — the density-era
+discipline. Not a signa-fractal-2 mint: §§2–3 untouched.
 
-WHAT IS DELIBERATELY NOT IN THE SEED: occurred_at, issued_at,
-client_ref, prev_head, doc_chain state — everything that is only
-decided AT the strike. The seed depends solely on what the signer
-sees and sets, so the overlay's figure at any rest state IS the
-figure that click will mint: as he drags, the seed re-derives and
-the figure regrows from it, and at the strike nothing changes.
-That identity — previewed = struck — is the amendment's whole
-point.
-
-ADOPTION. Core computes figure_seed at issue from the submitted
-facts (single source of truth: Core's canonicalization) and stores
-it on the entry beside doc_hash; the issue response and the public
-record carry it. The desk computes the same seed at overlay time
-from the same inputs; conformity is proven by the test vector
-below and by a staging strike whose stored figure_seed equals the
-overlay's. The chain is untouched: entry_hash and the doc_hash
-fold are computed exactly as before, over exactly the same
-canonical entry — figure_seed is a derived display seed stored
-alongside, never an input to the fold. The seal code still derives
-from doc_hash.
-
-ERA RULE. A record carrying figure_seed renders its figure from
-figure_seed; a record without one derives from doc_hash /
-entry_hash exactly as before. Keyed on the record's own fields —
-the same discipline as the density eras. This is an amendment, not
-signa-fractal-2: the block derivation and word mappings (§§2–3)
-are untouched; A4 already established that what feeds the
-derivation may be amended while the derivation stands.
+SUPERSEDED. Sentinel's same-day Core-computed variant (a
+canonical prospective OBJECT hashed at issue and stored in a
+column, shipped in Core v0.31) is superseded by this definition
+entire: two drafts of one amendment were built in parallel from
+the same instruction, and the desk's construction is the one
+that fits the architecture — the seed belongs inside the sealed
+facts, computed by the surface that holds the signer's inputs.
+Core v0.33 retires the computation; the column stands inert.
 
 §6.6 NARROWED. The digest-stamp preview seed survives only for
 rehearsals where no signer or settings exist yet. The placement
 overlay is not a §6.6 preview: once placement begins, the overlay
 derives from the prospective seed.
 
-TEST VECTOR. For the canonical string
+TEST VECTOR. For prev_doc_hash = "aaaa…(64)" and the fields
+x 30.5 · y 70.2 · scale 1.1 · center_opacity 0.9 ·
+filament_opacity 1 · border_opacity 1 · border_colors 1 ·
+border_brightness 1.2 · border_shimmer 0.5 · filament_density
+120 · border_density 6 · uv_intensity 1.4 · web_intensity 1
+(default) · text1 "Seneca Garcia IV, Managing Member" · text2
+"Lux Builders, LLC", the canonical string is
 
-    {"area_label":"Received by — Lux Builders, LLC","doc_digest_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","doc_id":"5","kind":"signature","settings":{"border_density":6,"center_opacity":0.9,"filament_density":120,"filament_opacity":1,"scale":1.1,"seal_text":["Seneca Garcia IV, Managing Member","Lux Builders, LLC"],"uv_intensity":1.4,"x":30.5,"y":70.2},"signer":{"name":"Seneca Garcia","role":"seneca"},"surface":"emerald","v":"signa-prospective-1"}
+    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa|fig1|30.5|70.2|1.1|0.9|1|1|1|1.2|0.5|120|6|1.4|1|Seneca Garcia IV, Managing Member|Lux Builders, LLC
 
-figure_seed = a2743c779f0901ff0dcc57769a60441aca2503b61fbed9ca85c0fdf6c760b03f.
+and figure_seed =
+e7ea2a57bc08c967d039fee1238767a7fa02b719b296056a45706c8f29176133.
 An implementation that does not reproduce this hash from these
 inputs does not implement A7.
+
