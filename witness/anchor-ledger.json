@@ -1,8 +1,8 @@
 {
-  "checkpointed_at": "2026-12-08T17:45:07Z",
-  "entries": 44,
-  "head": "5c2f2680a2d7bf5413975402aee182ca0e6d1e649adf78165f428d342f365253",
+  "checkpointed_at": "2026-12-08T18:23:43Z",
+  "entries": 53,
+  "head": "31b94c1f49184bb86416c95ed4384e6cfceaff42345261cddb08ce6f294edac0",
   "ledger": "GENNY Core anchor ledger",
   "note": "Public witness checkpoint: the head hash and entry count of GENNY Core's append-only anchor ledger at the time above. No facts, no amounts, no signer data. Anyone can verify any anchor at the verify link, and the ledger is mirrored off-host and recomputed from genesis on every sync. If this head ever disagreed with the live ledger's verdict, the disagreement itself would be the story.",
-  "verify_head": "https://api.genny.site/verify/5c2f2680a2d7bf5413975402aee182ca0e6d1e649adf78165f428d342f365253"
+  "verify_head": "https://api.genny.site/verify/31b94c1f49184bb86416c95ed4384e6cfceaff42345261cddb08ce6f294edac0"
 }
