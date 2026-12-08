@@ -159,6 +159,25 @@ lines complete as the filaments arrive. Before the seal strikes — and on
 any unsealed document — there is no border, no filament, no emblem:
 plain paper.
 
+### Amendment A5 — the join, amended by the signer's ruling (Dec 8, 2026)
+
+Seneca ruled the §6.3 ride-along join a non-connection: "the weaving
+in and out on the borders has to be the true connection." Desk v178
+(live) builds, and this amendment adopts for every surface: from the
+meeting point M_i the filament runs along the band for TWO
+undulations of k* (superseding §6.3's one-undulation span), its offset
+oscillating across the band — sine, amplitude 0.46 × band depth D,
+phase-locked to k*'s direction, undulation count, and phase rhythm —
+so the filament CROSSES the circuits in turn. Crossings alternate
+over/under by perimeter order; at an under-crossing the circuit's own
+arc (±0.35 of its undulation around the crossing) is re-stroked over
+the filament in the circuit's ink. Identical construction on the
+document and in the placement preview. The DERIVATION is untouched —
+families, blocks, meeting point, and the k* choice stand as §§6/8 fix
+them; the weave is the join's rendering, downstream of the table,
+presentation-class in §6.5's sense. (§6.3's original letter stands in
+its section as history; this amendment governs.)
+
 ## 7. The orbit family — Amendment A2 (Dec 8, 2026, Seneca's Buddhabrot ruling)
 
 Seneca's ruling: the growth's DRAWING as a branching tree is rejected —
@@ -283,16 +302,63 @@ present different figures, and the figure would stop being evidence.
   facts carry `facts.settings = {filament_density, border_density}`.
   The facts sit inside the entry hash, so the settings are as
   tamper-evident as the signer name; the doc_hash fold is unchanged.
-- DERIVATION: for a record carrying facts.settings, the counts come
-  from the settings, not the hash remainders — the corona count
-  N = filament_density exactly (the block("c") W1 remainder is retired
-  for the count; it still shapes start radii), and the border line
-  count L = border_density exactly (retiring §6.1's lerp for the
-  count). Every other parameter derives as before. A verifier reads
-  the record's settings and derives the identical figure.
-- BOUNDS (spec-level, so no record can make a verifier hang):
-  filament_density ∈ [40, 200]; border_density ∈ [4, 12]. A record
-  carrying out-of-bounds settings is invalid at issue (400).
+- DERIVATION (as built, desk v181 — the EXACT-COUNT form of the
+  original ruling governs): the densities ARE the counts —
+  filament_density ∈ [4, 600] is the corona count itself (block
+  ("c")'s W1 remainder retired for the count; it still shapes start
+  radii), border_density ∈ [4, 12] is the border line count (§6.1's
+  lerp retired for the count). Every per-member derivation stands as
+  before. At Place-open the desk's sliders initialize to the
+  document's own derived counts, so an untouched density records the
+  derived figure — the legacy look is the default path, and any
+  change is the signer's deliberate count. A settings-carrying record
+  reads its counts from the record (desk keys place_fd / place_bd,
+  mirrored in facts.settings at the strike); a record without them
+  derives under the original rules forever.
+- THE ONE-HOUR SCALAR ERA (history): desk v180 (one hour, no prod
+  strike) built multiplier scalars instead — fd ∈ [0.4, 1.6],
+  bd ∈ [0.5, 1.5], N = clamp(round(N0 × fd), 24, 220),
+  L = clamp(round(L0 × bd), 4, 10), first-N population, identity at
+  fd = bd = 1. Superseded entire by v181. Renderers discriminate
+  eras on the record's own values: a value in count range (≥ 40 /
+  ≥ 4, integer) reads as a count; a value in scalar range reads as a
+  scalar — so no record ever renders differently from how it was
+  struck (the scalar era produced replica strikes at most).
+- BOUNDS: filament_density ∈ [4, 600], border_density ∈ [4, 12],
+  enforced by the issuing surface at the controls and at the write,
+  so a malformed record cannot exist from the desk's ops. (A Core- or
+  handler-side 400 to a malformed non-desk caller is a logged
+  follow-on at the desk, not a pre-strike requirement — Sentinel's
+  ruling, Dec 8, 2026: Core does not interpret facts beyond the
+  doc_chain by design; the issuing surface's enforcement is the
+  control of record while it is the only issuer.)
+- BOUNDS RECONCILED TO THE SIGNER'S HAND (Dec 8, 2026, 12:13 EST —
+  Seneca's live test of the placement controls): "The filaments
+  should be the number of filaments that are shooting out — tons of
+  them, overcrowding the page to almost an unreadable network at the
+  max, and just maybe four to six, very few filaments at the least,
+  but still filaments there nonetheless." A4's original floor of 40
+  contradicted his minimum and is WITHDRAWN: the floor is 4 — the
+  bottom of his stated band, and never zero (a record with no corona
+  is not a sparse seal, it is a missing one; the border's fullness
+  and the interweave presuppose filaments exist). The ceiling rises
+  to 600, a stated rendering bound: past roughly 600 filaments the
+  figure's path count (each filament draws its curve, its weave, and
+  its re-strokes in two layers) pushes the verify performance and
+  the printed page from "almost unreadable" — his words for the max
+  — into actually broken. No evidence reason supports any higher
+  floor: a sparse figure is still fully derived and independently
+  recomputed per filament, so verification does not weaken as the
+  count falls. The border range [4, 12] was not in his statement and
+  stands.
+- VERIFY-SIDE CONSEQUENCE (Sentinel): the verify figure must match
+  the struck document's, or recognition fails — so the public anchor
+  record carries the two density values (settings {fd, bd}) when
+  present in facts, and the verify performance applies the same
+  rules INCLUDING the era discrimination. The remaining settings
+  stay off the public record (presentation-class, desk-record
+  territory). Core v0.18 carried the scalar form; v0.20 carries the
+  exact-count form with era discrimination.
 - LEGACY: records without facts.settings — everything anchored before
   this amendment — derive under the original rules forever. The rule
   is keyed on the record's own facts (the alg-agility pattern of Spec
@@ -303,6 +369,19 @@ present different figures, and the figure would stop being evidence.
   considered seal, and verifiers may honor or normalize them without
   breaking conformance. Placement and size are the document's own
   geometry, already surface facts.
+
+### Settings bound at the strike (Dec 8, 2026, desk v178)
+
+Beyond the two densities, the desk binds the signer's FULL settings
+set into the signature anchor's facts.settings at the strike:
+placement, size, seal-center opacity, filament opacity, and four
+border scalars — opacity, color-spread (on the hue drift), brightness,
+shimmer energy. Seneca's words: "when it hashes on the seal, it's set
+and it's done." The desk's own record remains the render source; the
+anchor's facts are the COMMITMENT — presentation-class values recorded
+in facts are commitments of record even where a verifier may
+normalize their rendering. No Core change: the facts canonicalize as
+issued. First live exercise: his strike on the Gavin letter.
 
 ### 10.1 Parameters of record + the signer's gate (Dec 8, 2026)
 
