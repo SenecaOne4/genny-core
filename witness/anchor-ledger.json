@@ -1,1 +1,8 @@
-{"checkpointed_at":"2026-12-08T13:57:11Z","entries":15,"head":"b2c777c16a7e556520adea036738bf079c0fcee4608153cc4aa57f4e8ec181c6","ledger":"GENNY Core anchor ledger","note":"Public witness checkpoint: the head hash and entry count of GENNY Core's append-only anchor ledger at the time above. No facts, no amounts, no signer data. Anyone can verify any anchor at the verify link, and the ledger is mirrored off-host and recomputed from genesis on every sync. If this head ever disagreed with the live ledger's verdict, the disagreement itself would be the story.","verify_head":"https://api.genny.site/verify/b2c777c16a7e556520adea036738bf079c0fcee4608153cc4aa57f4e8ec181c6"}
+{
+  "checkpointed_at": "2026-12-08T14:20:55Z",
+  "entries": 18,
+  "head": "a23c33931e6387842523893d9b7dd995ef1b915cc34bc6001a5d7fc30e1d5424",
+  "ledger": "GENNY Core anchor ledger",
+  "note": "Public witness checkpoint: the head hash and entry count of GENNY Core's append-only anchor ledger at the time above. No facts, no amounts, no signer data. Anyone can verify any anchor at the verify link, and the ledger is mirrored off-host and recomputed from genesis on every sync. If this head ever disagreed with the live ledger's verdict, the disagreement itself would be the story.",
+  "verify_head": "https://api.genny.site/verify/a23c33931e6387842523893d9b7dd995ef1b915cc34bc6001a5d7fc30e1d5424"
+}
