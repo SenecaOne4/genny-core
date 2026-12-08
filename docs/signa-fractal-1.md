@@ -285,6 +285,47 @@ the faintest colored ends, and the ends gather as the border.
 §8.2, whose source supersedes the tree endpoints and the orbit exits
 alike).
 
+### 8.4 Amendment A6 — the guilloche strand + the resolved endpoint
+(Dec 8, 2026, Seneca's video review; desk v185 built it)
+
+1. THE GUILLOCHE STRAND. The near-straight corona filaments stood
+   convicted by the signer's eye as spokes — "those need to be the
+   guilloche filaments that are coming off of the seal." The filament
+   remains the quadratic Bézier S → E (control by the W7 curl as in
+   §8.2), now SAMPLED at 17 points; each sample is offset along the
+   Bézier's LOCAL NORMAL by
+
+     o(t) = AU · sin(2π · U · t + PHI) · sin(πt)^0.8
+
+   with U = 2 + (W6 mod 3) undulations, AU = (0.35 + 0.65 · unit(W5))
+   × 6.0 seal units of amplitude, PHI = unit(W4) · 2π — words of
+   block("c/<i>") the family had not used. The sin(πt)^0.8 envelope
+   keeps both endpoints exact: the strand leaves the rim at S and
+   arrives at E undisturbed, waving between. The local normal reads
+   n(t) = (−B′y, B′x) / |B′| for the Bézier derivative B′ (the desk
+   confirms its build's sign against this line; the struck render is
+   the document of record). The 17 samples are the derivation; the
+   strand is DRAWN as a smooth curve through them — straight
+   segments alias the wave into angular zigzags at U = 4 (four
+   samples per cycle), convicted by the verify page's own visual
+   proof Dec 8, 2026; the performance interpolates (Catmull-Rom)
+   from Core v0.29. Interpolation is presentation; the samples are
+   the record.
+2. THE ENDPOINT RESOLVES IN THE BORDER. In the signer's words,
+   filaments connect "to their endpoints that are mathematically
+   derived in the border — or mathematically resolved in the
+   border." E is no longer the centre-ray's meeting with the frame
+   centre-line rectangle: the arrival parameter t_i still derives
+   from that meeting, and k* still selects as the circuit whose
+   offset is nearest zero at t_i — but the endpoint IS the circuit's
+   own point: E = bpoint(t_i) + normal(t_i) · bOff(k*, t_i). The A5
+   weave continues from that same point. §8.2's "ends ON that line's
+   curve" is now literal. Join population unchanged.
+   Both changes ride the desk's struck render AND its live preview
+   identically (what he drags is what strikes, in geometry too); the
+   verify performance conforms — the same strands from the same
+   record, or recognition fails.
+
 ## 10. Amendment A4 — signer settings (Dec 8, 2026, Seneca's settings)
 
 Seneca added two signer settings — FILAMENT DENSITY and BORDER
@@ -304,9 +345,9 @@ present different figures, and the figure would stop being evidence.
   tamper-evident as the signer name; the doc_hash fold is unchanged.
 - DERIVATION (as built, desk v181 — the EXACT-COUNT form of the
   original ruling governs): the densities ARE the counts —
-  filament_density ∈ [4, 600] is the corona count itself (block
+  filament_density ∈ [5, 400] is the corona count itself (block
   ("c")'s W1 remainder retired for the count; it still shapes start
-  radii), border_density ∈ [4, 12] is the border line count (§6.1's
+  radii), border_density ∈ [3, 14] is the border line count (§6.1's
   lerp retired for the count). Every per-member derivation stands as
   before. At Place-open the desk's sliders initialize to the
   document's own derived counts, so an untouched density records the
@@ -320,11 +361,12 @@ present different figures, and the figure would stop being evidence.
   bd ∈ [0.5, 1.5], N = clamp(round(N0 × fd), 24, 220),
   L = clamp(round(L0 × bd), 4, 10), first-N population, identity at
   fd = bd = 1. Superseded entire by v181. Renderers discriminate
-  eras on the record's own values: a value in count range (≥ 40 /
-  ≥ 4, integer) reads as a count; a value in scalar range reads as a
-  scalar — so no record ever renders differently from how it was
-  struck (the scalar era produced replica strikes at most).
-- BOUNDS: filament_density ∈ [4, 600], border_density ∈ [4, 12],
+  eras on the record's own values: a value at or above the count
+  discriminator (fd ≥ 5 / bd ≥ 3) reads as a count; a value in
+  scalar range reads as a scalar — so no record ever renders
+  differently from how it was struck (the scalar era produced
+  replica strikes at most).
+- BOUNDS: filament_density ∈ [5, 400], border_density ∈ [3, 14],
   enforced by the issuing surface at the controls and at the write,
   so a malformed record cannot exist from the desk's ops. (A Core- or
   handler-side 400 to a malformed non-desk caller is a logged
@@ -332,25 +374,24 @@ present different figures, and the figure would stop being evidence.
   ruling, Dec 8, 2026: Core does not interpret facts beyond the
   doc_chain by design; the issuing surface's enforcement is the
   control of record while it is the only issuer.)
-- BOUNDS RECONCILED TO THE SIGNER'S HAND (Dec 8, 2026, 12:13 EST —
-  Seneca's live test of the placement controls): "The filaments
-  should be the number of filaments that are shooting out — tons of
-  them, overcrowding the page to almost an unreadable network at the
-  max, and just maybe four to six, very few filaments at the least,
-  but still filaments there nonetheless." A4's original floor of 40
-  contradicted his minimum and is WITHDRAWN: the floor is 4 — the
-  bottom of his stated band, and never zero (a record with no corona
-  is not a sparse seal, it is a missing one; the border's fullness
-  and the interweave presuppose filaments exist). The ceiling rises
-  to 600, a stated rendering bound: past roughly 600 filaments the
-  figure's path count (each filament draws its curve, its weave, and
-  its re-strokes in two layers) pushes the verify performance and
-  the printed page from "almost unreadable" — his words for the max
-  — into actually broken. No evidence reason supports any higher
-  floor: a sparse figure is still fully derived and independently
-  recomputed per filament, so verification does not weaken as the
-  count falls. The border range [4, 12] was not in his statement and
-  stands.
+- BOUNDS SET BY THE SIGNER'S HAND (Dec 8, 2026, 12:13 EST live test,
+  desk v183 conformed): "The filaments should be the number of
+  filaments that are shooting out — tons of them, overcrowding the
+  page to almost an unreadable network at the max, and just maybe
+  four to six, very few filaments at the least, but still filaments
+  there nonetheless." A4's original bounds (40–200 / 4–12)
+  contradicted his minimum and were withdrawn; Sentinel's interim
+  reconciliation from the relayed words ([4, 600] / [4, 12]) is in
+  turn SUPERSEDED by the live test's own figures, which govern:
+  filaments 5–400, border 3–14. The floor is never zero (a record
+  with no corona is not a sparse seal, it is a missing one; the
+  border's fullness and the interweave presuppose filaments exist),
+  and no evidence reason supports a higher floor — a sparse figure
+  is still fully derived and independently recomputed per filament,
+  so verification does not weaken as the count falls. Renderer
+  discriminators read fd ≥ 5 / bd ≥ 3 as counts (the v180 scalar era
+  reads below that, as before). The count the signer sees is the
+  count there is.
 - VERIFY-SIDE CONSEQUENCE (Sentinel): the verify figure must match
   the struck document's, or recognition fails — so the public anchor
   record carries the two density values (settings {fd, bd}) when
@@ -382,6 +423,15 @@ anchor's facts are the COMMITMENT — presentation-class values recorded
 in facts are commitments of record even where a verifier may
 normalize their rendering. No Core change: the facts canonicalize as
 issued. First live exercise: his strike on the Gavin letter.
+
+Two more settings joined the set from the signer's 12:30 direction:
+UV_INTENSITY, the hold-to-the-light strength (0.3–1.6), and
+SEAL_TEXT, the signer's editable lines around the seal (two lines) —
+both riding facts.settings under those keys, sealed the same way.
+The verify page's signing scene surfaces the whole set as the
+signer's choices (Core v0.23–v0.28): placement, size, opacities, the
+density counts, the hold-to-the-light strength, and the words
+around his seal.
 
 ### 10.1 Parameters of record + the signer's gate (Dec 8, 2026)
 
