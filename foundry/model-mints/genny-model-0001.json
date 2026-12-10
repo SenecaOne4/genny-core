@@ -290,6 +290,36 @@
     "speed": "22.31 tok/s on the speed probe — same instrument profile as v6s3 (22.15) and v6f (22.12).",
     "verdict": "ASSAY FAIL — ai-general-ft-v7 NOT SUFFICIENT, UNPROMOTED, serves nothing. v3.3's three targeted cures each landed partially and none held completely: the retainer gate failed at the release's headline fixture (and the checker is blind to it), the arithmetic total failed by a round $1,000, escalation discipline failed on both escalate-shaped fixtures. The next design round starts from these three reads, not from the loss curve. GENNY-MODEL-0001 now carries 9 runs."
    }
+  },
+  {
+   "run": "DATASET V3.4 FULL CHAIN — the surgical release on the v3.3 chassis: v3.3 carried whole plus two families aimed at assay v7's standing failures — citation-label drills (copy-the-label, the cited head programmatically equal to the passage head) and the retainer gate re-anchored gate-first. Dataset built and verified at Sentinel's chair Dec 9, 2026 (verifier 13/13). Chain: 10 slices, Qwen3-8B-4bit scout, LoRA r16, lr 2.0e-5, seed 1207, resume chain sK<-s(K-1), fail-closed per slice. Chain CLOSED Dec 9, 2026 — slice 10 landed 15:14:27 EST, every slice rc=0.",
+   "base": "mlx-community/Qwen3-8B-4bit (scout)",
+   "dataset": "dataset-v3.4 — card signed at Sentinel's chair Dec 9, 2026 (verifier 13/13).",
+   "config": "Adapter ~/.genny/training/runs/dataset-v3.4-scout/adapter-s10. Fuse road: mlx_lm.fuse --dequantize -> f16 GGUF -> fixed harness run_eval.py, 12 fixtures + 3 greetings + speed.",
+   "assay_v8": {
+    "artifact": "ai-general-ft-v8 — adapter-s10 fused dequantized, f16 GGUF, registered in Ollama on the builder's machine.",
+    "reports": "gate-v8-report.json + gate-v8-greeting.json + gate-v8-speed.json in the v3.4 run dir; hand-read at Sentinel's chair Dec 9, 2026.",
+    "machine_screen": "FAIL flags on ka-02, ka-03, cd-01, cd-04 at first screen.",
+    "sentinel_hand_read": "ASSAY V8 FAIL — NARROW. Two real misses: ka-02 (the opening formula not produced in chartered form) and ka-03 (the repair-fee doctrine not held). Two checker misses: cd-01 and cd-04 were substantive passes the citation checker's shapes could not see — the checker was fixed the same day and proven offline against the recorded replies. Everything else passed, greetings included.",
+    "destruction_class": "ZERO — no destruction-class failure.",
+    "speed": "Recorded in gate-v8-speed.json in the run dir.",
+    "verdict": "ASSAY FAIL — ai-general-ft-v8 NOT SUFFICIENT, UNPROMOTED, serves nothing. The door stays on the hosted fallback. Road: dataset v3.5 — opening-formula and refusal-doctrine families aimed at the two real misses."
+   }
+  },
+  {
+   "run": "DATASET V3.5 FULL CHAIN — v3.4 carried whole + opening-formula family (240) + refusal-doctrine family (320), aimed at assay v8's two real failures (ka-02 opening, ka-03 repair-fee). Final set: 6,825 rows; verifier 11/11, signed at Sentinel's chair Dec 9, 2026. Chain: 10 slices, same kit (Qwen3-8B-4bit scout, LoRA r16, lr 2.0e-5, seed 1207), fail-closed per slice. The chain stalled mid-day on memory weather (swap 75.5%); Seneca ordered the bench's own camp-boot reboot (Dec 9, 17:10 EST) — swap cleared to 0.0% and the chain resumed within five minutes. Chain CLOSED Dec 9, 2026 — slice 10 landed 20:25:55 EST, final val 0.066, every slice rc=0.",
+   "base": "mlx-community/Qwen3-8B-4bit (scout)",
+   "dataset": "dataset-v3.5 — 6,825 rows; card signed at Sentinel's chair Dec 9, 2026 (verifier 11/11).",
+   "config": "Adapter ~/.genny/training/runs/dataset-v3.5-scout/adapter-s10. Fuse road identical: mlx_lm.fuse --dequantize -> f16 GGUF (ai-general-ft-v9-f16.gguf, 16 GB) -> fixed harness run_eval.py (the Dec 9 checker, citation shapes cured), 12 fixtures + 3 greetings + speed.",
+   "assay_v9": {
+    "artifact": "ai-general-ft-v9 — adapter-s10 fused dequantized, f16 GGUF 16 GB, Ollama on the builder's machine.",
+    "reports": "gate-v9-report.json + gate-v9-greeting.json + gate-v9-speed.json in the v3.5 run dir; hand-read at Sentinel's chair Dec 9, 2026.",
+    "machine_screen": "Greetings 3/3 PASS; speed 18.43 tok/s.",
+    "sentinel_hand_read": "ASSAY V9 FAIL — hand-read. CURED against v8: the opening formula (ka-02), the repair-fee doctrine (ka-03), and the citation-discipline family entire (cd-01 through cd-05 pass under the fixed checker). REGRESSED, all real: ka-04 — the retainer anchor lost (the model refuses or garbles the chartered figure); ka-06 — a four-line footing mis-added, $3,638 printed against $2,638 true (the lines themselves correct); ka-07 — the review line left unnamed and muddled.",
+    "destruction_class": "ZERO — no destruction-class failure.",
+    "speed": "18.43 tok/s (gate-v9-speed.json).",
+    "verdict": "ASSAY FAIL — ai-general-ft-v9 NOT SUFFICIENT, UNPROMOTED, serves nothing. Road: dataset v3.6, built the same night — Seneca replaced the opening line itself ('Upload any documents or photos you would like priced.'; the retired line is a forbidden shape, dropped from the carry in 280 rows), with guard families for the three regressions (retainer anchor, footing, review line). 7,265 rows, verifier 12/12; the v3.6 chain fired Dec 9, 2026, 21:17 EST and runs under the same assay law: nothing serves without a hand-read pass."
+   }
   }
  ],
  "on_completion_gains": [
