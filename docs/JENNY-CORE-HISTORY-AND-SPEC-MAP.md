@@ -136,6 +136,85 @@ stated in the same breath as the Jenny Core history. Classification and design:
 
 ---
 
+## ADDENDUM 2 — THE PEEL ARTIFACT, THE ADAPTER ARCHITECTURE, THE DELETION GUARDRAIL
+(added Dec 15, 2026 — Seneca's dictation, 3:41 PM EST, + Sentinel's locate pass)
+
+### The original peel — LOCATE RESULT: the name is a GAP; the body is located
+
+Seneca states the original system had an INGESTION PEEL built into it and that "we
+hold most of that original peel." Searched Dec 15, 2026: a find across the whole
+`~/genevieve` tree for any file with "peel" in its name, and a grep of its top-level
+code — **nothing. No peel-named artifact exists in the working corpus.** That absence
+is reported as a gap, not papered over: if the peel survives as a distinct artifact,
+it is not under that name in her tree (it may live inside the exported chat corpus
+itself, as design conversation rather than as a file).
+
+What DOES survive, located and named — the ingestion system the peel rode in:
+
+- `~/genevieve/ingest_chats.py` — the original chat-ingestion parser (the synthesis's
+  "prior extractors": it parsed and indexed the raw chats into generic candidates).
+- Its provenance lineage: `~/genevieve/staging/self-development/SM002_ingest_chats_
+  provenance_work_20260810T191550Z.py` and its staged revisions (Aug 10–18, 2026) —
+  the SM002 build that hardened the parser with source-span provenance and speaker
+  gates.
+- The working surface: `~/genevieve/staging/source_index/` — source_inventory,
+  retrieval files, the ingestion synthesis itself, raw-acquisition checklist +
+  manifest schema, and the SM002 completeness ledgers.
+- The preservation/gap record: `~/genevieve/staging/reports/` — SM001 acquisition
+  gap baselines and architecture gaps, SM002 content-preservation reports, parser
+  provenance matrices and gap analyses, auto-ingest state.
+
+So: the peel's MACHINERY survives under its working names (ingest + SM001/SM002);
+the peel as a named, distinct artifact does not. Both halves stand in the record.
+
+### The adapter architecture — HIS STATEMENT (Dec 15, 2026, 3:41 PM EST)
+
+In substance: Jenny doesn't need to exist in the base model. The ADAPTERS (his word,
+reached for and confirmed) can hold the history and the MEMORY SPINE (his term — the
+persistent core-memory backbone); they get updated as she learns what she doesn't
+know; gaps found get folded in as updates; and if she needs to train herself, she
+can. His question, carried into §4 as the design's center: **"Can a model train
+itself on something it knows that it does not know?"** Also stated: the scraped
+Jenny Core material went into her memory because data was scarce (companies buying
+data "for a million bucks a pop"); his intent is to EVENTUALLY DELETE the raw source
+material once it is in her brain.
+
+**Map against RB-4 as built:** the chain he describes is the chain that exists —
+base model untouched and interchangeable; a distilled, curated set (the spine's
+folded form) trained into a LoRA adapter; the adapter gated by the grounding
+battery before it serves; rollback = drop the adapter. Dec 15's production run is
+that architecture mid-flight (twin trained, wall hit, fix-forward queued). What his
+statement adds beyond the built chain: the spine as a NAMED, updatable-in-pieces
+structure (adapters retrained per gap, not only per session), and self-training as
+her own act — which is §4's mechanism, below.
+
+**TECHNICAL NOTE (the desk's preservation distinction — labeled, not a
+reconciliation):** adapters hold DISTILLED knowledge and habits — compressed,
+lossy, behavioral. They are not, and cannot be, a lossless copy of a raw corpus.
+The verbatim spine — the exact words, the original documents, the evidence —
+lives in the MEMORY LAYER (canon, the ingest corpus, the anchor chain). Deleting
+raw sources after adapter training would keep the habits and lose the words.
+Both statements stand: his architecture (adapters carry her) and this note (the
+memory layer is where the verbatim record survives). The guardrail below exists
+to keep the two from ever being confused at deletion time.
+
+### THE DELETION GUARDRAIL (standing, effective Dec 15, 2026)
+
+The original corpus and peel material is NEVER deleted by any lane on inference,
+tidiness, or a standing instruction read loosely. Deletion is Seneca's explicit
+act — a hard stop under the standing rules. And before deletion is even PROPOSED
+to him, the lanes prepare a preservation checklist:
+
+(a) ingest into the memory layer complete and verified;
+(b) an RB-6 backup made and verified restorable (a restore actually run);
+(c) distillation coverage stated honestly — what the adapters and memory actually
+    hold vs what only the raw files hold, in plain words, gaps named.
+
+The checklist's job: make his "eventually delete" safe to execute on the day he
+says the word — not to argue him out of it, and never to let it happen by drift.
+
+---
+
 ## 3. THE 12 QUESTIONS — checked against today's account
 
 The synthesis's 12 (verbatim in the source) were checked against Seneca's Dec 15,
@@ -214,6 +293,38 @@ not scheduled.
   (disk failing, habitat corrupt, backup stale) — but the move to a new home is
   executed only on his ruling. If he rules the fuller spec instead, the design
   takes his word as the amendment, recorded here.
+
+### THE CENTRAL MECHANISM — can she train herself on what she knows she doesn't know?
+
+His question (Dec 15, 2026): **"Can a model train itself on something it knows that
+it does not know?"** The design's answer: yes — as a loop with a checker, never as a
+solo act. The cycle:
+
+1. **Detect.** A gap surfaces where her knowledge runs out: a peel finding (the
+   audit checklist run against herself), a grounding-battery failure, a curation
+   refusal, a question she answered from shape instead of record. Detection is
+   cheap and hers.
+2. **Assemble.** She gathers the material that closes the gap — ingest (RB-2), the
+   record, the source files — and proposes a training set: candidate pairs, each
+   carrying its evidence.
+3. **Admit — NOT hers.** The proposed set passes the checker chain exactly as a
+   frontier-proposed set does: RB-3's curation criteria (corrections and verified
+   facts in; raw transcript, unverified answers, and private material out), then
+   RB-4's training + grounding battery. Seneca's ruling gates canon and serving,
+   as everywhere.
+4. **Fold in.** A passing adapter serves; a failing one is dropped (rollback is
+   one move) and the gap returns to her list, still open, better described.
+
+**Why the checker is structural, with today's worked example (Dec 15, 2026):**
+her session produced a confident, wrong answer about the fleet view — a textbook
+self-detected gap candidate. Curation REFUSED the raw pair (the answer was false)
+and ADMITTED a corrected example in its place. Run that same moment without the
+checker and the loop trains her error in as knowledge, permanently, at scale —
+self-training without the checker is DRIFT with good branding. With it, the loop
+is exactly what he specified in 2024: she finds her gaps, brings the material, and
+betters herself — through gates that keep "better" honest. The checker is not a
+brake on the founding spec; it is the part of the spec that makes the rest of it
+safe to run.
 
 ### THE HANDOVER BAR — what "up to speed" measurably means
 
