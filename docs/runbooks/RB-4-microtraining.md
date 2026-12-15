@@ -12,6 +12,27 @@ her real base blob and composed in Ollama as `genevieve-micro` — her base + th
 layer (facts, voice, habits; the design's layer rule). The adapter serves ONLY after
 the grounding battery passes against it.
 
+## PRE-FLIGHT (standing — every run, before the twin loads or anything trains)
+
+*Ported Dec 15, 2026, on Seneca's word: "Lessons we already learned from this."
+This step is a CROSS-CLASS PORT of the render-weather doctrine (memory weather
+checked before a fire, watched during it) into the train pipeline — the doctrine
+lived in the render class and was never carried over, so production run v1
+(Dec 15) hit a Metal out-of-memory at iteration ~100 of 150 that this pre-flight
+exists to prevent. The tuition was already paid twice before: the Jev weight
+report named Ollama's resident model as the machine's standing weight, and a
+same-day render died of the same residency.*
+
+1. **Inventory resident model weight** on the box (Ollama's loaded models, any
+   other serving process) and write the inventory into the run record.
+2. **Unload Ollama's resident models** (her base included — serving resumes
+   after; a training window is a training window).
+3. **Verify free memory** against the twin's known load footprint (the Dec 15
+   load test: ~19.6 GB peak for the 35B twin) plus the training workspace. If
+   the free figure doesn't clear it, do not fire — report the weather, don't
+   discover the wall.
+4. Only then proceed to the steps below.
+
 ## Steps
 1. **Dataset:** the accumulated curated set from RB-3 (`~/microtrain/data2/train.jsonl`;
    seed = `data/train.jsonl`, built by `~/microtrain_dataset.py`). Count the examples
