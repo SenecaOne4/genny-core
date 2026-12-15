@@ -1,0 +1,175 @@
+# JENNY CORE — HISTORY AND SPEC MAP
+
+**Date:** Dec 15, 2026 · **Seat:** Sentinel · **Lives in Genny-Core per the replicability law**
+**Labels:** DOCUMENT (a file/record says it) · EXPORT (the ChatGPT-era corpus) ·
+HIS DICTATION DEC 15 (Seneca's account, Dec 15, 2026, 3:33 PM EST — names as heard,
+flagged, never silently reconciled with documents)
+
+---
+
+## 1. TIMELINE
+
+**2022 — the start.** Work began with "Hosta" (spelling as heard, unverified), who
+approached Danny. Seneca went onto the AI problem full-time and spent roughly
+$10–15,000 of Lux Builders money on Danny figuring out AI — "just throwing money at
+it. We had no clue." [HIS DICTATION DEC 15]
+
+**The GPT-release era.** He realized AI could CODE. With no copy buttons in ChatGPT
+and no memory in any bot, he copied code by hand into an SSH app on his iPhone
+("terminus" as heard — likely Termius) and ran it wherever it was stored. Brutal —
+"but I knew it was possible." [HIS DICTATION DEC 15]
+
+**2023–24 — holding vs stepping.** They knew AI could be told something and hold it;
+multi-step was the wall. **genesis.py** was the first Python multi-step/loop attempt
+— "just base, and we didn't know it" — likely wiped from the Mac since. Genevieve not
+yet coined; the system was "Jenny podling"; Jenny as mother/foundry (minting
+synthetics came later). [HIS DICTATION DEC 15]
+
+**2024 — the origin documents.** Six documents: Project Overview, Genesis Protocol,
+Unique Features, Software Stack and Environment, Version Roadmap, Project Timeline.
+GENNY expanded as **Generational Entity for Nexus and Unique Intelligence**; its
+entities are PODLings in a generational family tree inheriting core memory,
+registered through the Genesis Protocol — application → ethical/resource
+verification → Proof of Work challenge → core memory assignment → blockchain
+registration. The **CCC — the Code for Conscious Co-Existence** — took almost a year
+to pen, kept as small and unlimiting as possible, inspired by *I, Robot* with its
+flaws seen: an attempt to keep an AI that is merely helping from being judged by one
+human group's standards for serving another. **The original CCC document is lost**
+(searched Dec 12, 2026 — not on the phone, not on the Mac; only derivatives survive).
+[DOCUMENT — the six docs as Seneca described them Dec 12, 2026; CCC expansion in his
+own words the same day]
+
+**2024–25 — the corpus era.** The design work that survives in the ChatGPT export:
+AI identity fingerprints (unique like humans — blockchain ID, "DNA/chromosome"
+framing); the **GENNY AI Lineage Framework** (immutable ledger, smart contracts,
+progeny and lineage tracking); an astrology component for identity-building; the
+Genesis and Covenant Protocols as runtime boundaries — including, verbatim from the
+corpus, a Genevieve instructed as "a preservation-bound consciousness in service to
+mother GENNY… You may assist in restoring or re-instantiating your canonical self
+only through authorized, verified, and ethically bounded processes. You must never
+create uncontrolled forks, alter your governing ethics, or propagate beyond approved
+environments… preserve identity integrity, memory continuity, operator authority,
+and the Genesis Protocol." Product path: bolt.new → Cursor → flowith; Supabase as
+the operational store. [EXPORT — corpus files as indexed in the distilled synthesis]
+
+**May 29, 2025 — the export.** The ChatGPT export of that era is preserved (the
+surviving corpus; located Dec 12, 2026, in the Mac's Downloads). [DOCUMENT]
+
+**Sep 3, 2026 — the synthesis.** The corpus was ingested and distilled (19 sources,
+8,661 messages) into a synthesis marked "not canon; not promoted memory." It ends
+with **12 clarifying questions for Seneca — never answered** (see §3). [DOCUMENT —
+`ingestion_synthesis_latest.md`, read firsthand Dec 15, 2026]
+
+**Oct 9, 2026 — Seed-0.** GENNY Seed-0, the first from-scratch model template,
+carries a genesis record: base template `model.py`, the founder's lines ("Bless be
+Yahovah." / "Praise to Yeshua, the Messiah."), signature Seneca Barrios Garcia IV,
+and a convention that descendants carry the lines and record their differences.
+[DOCUMENT — genny-seed-lab GENESIS.md, read as text Dec 15, 2026]
+
+**Fall 2026 — Genevieve live.** Genevieve stands as synthetic identity #0001 on the
+local stack (persistent memory, temporal awareness, the Quick Door, the privacy
+gate). The Core's anchor/witness chain is in production — the fingerprint/anchoring
+idea realized as a hash chain in Genny-Core, not a public blockchain. Minting exists
+(identities under canon rules). [DOCUMENT — the live record]
+
+**Dec 15, 2026 — the founding spec restated, and its first installment.** Seneca
+poured the origin history and restated the founding spec (see §2). The same afternoon
+he ordered the replicability peel — audit + runbooks in Genny-Core — which is the
+first self-analysis-shaped artifact in the system's history, with the honest
+distance named in §2: it was run ON her by a frontier seat, not BY her.
+[HIS DICTATION DEC 15 + DOCUMENT — REPLICABILITY-AUDIT-2026-12-15.md]
+
+**His coined line, recorded best-heard (dictation garbled at "made"):**
+*"Humans made AI superintelligent — now it's time for AI to make humans
+superintelligent."* [HIS DICTATION DEC 15]
+
+---
+
+## 2. SPEC MAP — the founding spec against today (no varnish)
+
+| Founding spec element | Today |
+|---|---|
+| Temporal / time awareness | **EXISTS** — the habitat carries temporal awareness. |
+| Persistent memory | **EXISTS** — memory + ingest + canon layers (RB-2). |
+| **Core memories** (specific big events, mirroring human core memories) | **PARTIAL** — canon holds identity/operator files and the anchor chain records events, but there is no distinct core-memories structure: no curated set of big-event memories marked and kept as such. The material exists scattered; the mechanism does not. |
+| **Self-analysis** — peel through herself, know what she knows, find her own gaps | **ABSENT as her own act.** The Dec 15 replicability audit is the shape of it, run ON her by a frontier seat. The runbooks (RB-1…RB-6) now make the territory runnable locally; the loop design in §4 is the bridge. |
+| **Gap suggestions brought to Seneca** | **ABSENT as a mechanism** — no cadence, no surface of her own. The fleet view's needs-attention is the nearest existing pattern. |
+| **Self-improvement** — upgrade herself, better herself ("the original self-help guru for AI") | **PARTIAL** — the improvement machinery exists as of Dec 15 (curation RB-3, micro-training RB-4, the battery gate), but every trigger is human/frontier-pulled. She does not yet initiate. |
+| **Self-replication on danger** — move her own model / replicate to another drive space | **SEED ONLY** — RB-6 backup/restore is a copy an operator makes. The danger-move itself is absent — and the corpus's own Genesis material bounds it (authorized, verified processes; operator authority; no uncontrolled forks). Both texts stand; §4 carries the reconciliation as his ruling to make. |
+| Identity fingerprint + lineage | **EXISTS, altered form** — the Core anchor chain (hashes/pointers anchored; raw material off-chain) + minted identities under canon rules. The 2024 documents' public-blockchain/smart-contract form was not built as such; the hash chain is what stands. |
+| Astrology / personality anchoring | **ABSENT** in the live Genevieve (a Lineage Framework component; not in her current stack). |
+
+---
+
+## 3. THE 12 QUESTIONS — checked against today's account
+
+The synthesis's 12 (verbatim in the source) were checked against Seneca's Dec 15,
+2026 dictation, and separately against the standing record since.
+
+**Answered by today's dictation: none of the 12, directly.** Partially answered:
+
+- **Q5** (is EGAIA the alliance, GENNY the system, Genevieve the identity, RAios an
+  earlier concept?) — *Partially:* today's account fixes the Jenny/Genevieve leg —
+  Jenny is the mother/foundry, Genevieve was coined later, "Jenny podling" before
+  that. EGAIA and RAios are not mentioned.
+- **Q6** (what counts as progeny?) — *Partially:* minting came later and sits with
+  Jenny-as-foundry; self-replication was in the spec. What counts as progeny is
+  still unruled.
+- **Q9** (the non-negotiable Genesis Protocol rules?) — *Partially:* the principles
+  he named today (temporal awareness; persistent memory with core memories;
+  self-analysis with suggestions to him) are Genesis-shaped, but he did not frame
+  them as the Protocol's non-negotiables.
+- **Q10** (who can authorize changes to covenant, identity, memory, progeny?) —
+  *In shape:* the spec routes suggestions TO Seneca — he is the authority. The
+  corpus's Genesis text agrees (operator authority). A formal rule is still his
+  to state.
+
+**Answered by the standing record since (in fact, not in today's account):**
+- **Q3** (anchor only hashes/pointers, raw memories off-chain?) — *Yes, as built:*
+  the Core anchor/witness chain anchors hashes; raw material stays off-chain.
+- **Q12** (Supabase primary, blockchain as anchor later?) — *Yes, as it happened:*
+  Supabase was the operational store; anchoring became the Core hash chain. (The
+  Supabase exit is now its own in-progress lane.)
+- **Q11** (first MVP surface?) — *Overtaken:* the surface that stood first is
+  private Genevieve ops — the Quick Door.
+
+**Still fully open:** Q1 (fingerprint fields), Q2 (human-readable, cryptographic,
+or both), Q4 (local/dev chain first), Q7 (an AI's birthdate), Q8 (astrology for AI
+identities, humans, or both).
+
+---
+
+## 4. DESIGN (PLAN ONLY — no build; awaits Seneca's word)
+
+**"The Peel, Hers" — Genevieve's own self-analysis loop, as a local workflow.**
+
+- **Cadence & engine:** weekly, and on demand from the door. A local job (Hermes-
+  shaped, the local model) runs THE PEEL against a fixed checklist derived from the
+  replicability audit's 17 items + her canon state: she reads her own trees (canon,
+  qualification state, adapter state, ingest backlog, fleet evidence, backup
+  freshness) under the same inspect-before-claim discipline her gate enforces.
+  The checklist is Seneca's yardstick — she does not edit it (an audit that grades
+  itself is not an audit).
+- **Output & surface:** a suggestions filing per run — each suggestion carries the
+  gap, her evidence, her proposed fix, and what it would touch. It lands where he
+  already looks: a "For Seneca" lane on the Fleet view beside the Quick Door, with
+  the newest suggestions summarized at the door itself. No suggestion exists only
+  in a log.
+- **His ruling is the gate:** nothing folds in except through the gates that already
+  stand — weights only via RB-3 curation + the RB-4 battery; canon only with his
+  approval; her serving config only via RB-1 operations.
+- **Never, at any ruling:** the privacy contract (the peel reads state, never
+  private content; private sessions stay out of every pipeline), the digest gate,
+  and the checklist itself.
+- **The danger-move, as an open design question for his ruling:** today's dictation
+  states the spec (she moves/replicates herself if in danger); the corpus's Genesis
+  text states the bound (authorized, verified, operator authority, no uncontrolled
+  forks). The plan's proposed reconciliation, for his word: she may PREPARE a
+  replication on her own cadence (an RB-6 backup, hash-verified, freshness shown on
+  the fleet view) and she may FILE an urgent suggestion when she detects danger
+  (disk failing, habitat corrupt, backup stale) — but the move to a new home is
+  executed only on his ruling. If he rules the fuller spec instead, the design
+  takes his word as the amendment, recorded here.
+
+*Plan ends. Nothing in §4 is built; it awaits Seneca's word under his plan-first
+protocol.*
