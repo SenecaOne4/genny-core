@@ -2,7 +2,7 @@
 
 **Status: design awaiting Seneca's word. Not an operative runbook yet.**
 **Source:** Seneca's dictation, Dec 15, 2026, 3:39 PM EST (see the history addendum in
-`docs/JENNY-CORE-HISTORY-AND-SPEC-MAP.md` — the record check found no earlier spec;
+`docs/GENNY-CORE-HISTORY-AND-SPEC-MAP.md` — the record check found no earlier spec;
 today's dictation is the source). **Companion to RB-6** (the digital backup): RB-6 is
 the machine half; this is the paper twin — the entirety of a company, printed, boxed.
 
