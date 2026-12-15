@@ -22,7 +22,7 @@ and no memory in any bot, he copied code by hand into an SSH app on his iPhone
 **2023–24 — holding vs stepping.** They knew AI could be told something and hold it;
 multi-step was the wall. **genesis.py** was the first Python multi-step/loop attempt
 — "just base, and we didn't know it" — likely wiped from the Mac since. Genevieve not
-yet coined; the system was "Jenny podling"; Jenny as mother/foundry (minting
+yet coined; the system was "Genny podling"; Jenny as mother/foundry (minting
 synthetics came later). [HIS DICTATION DEC 15]
 
 **2024 — the origin documents.** Six documents: Project Overview, Genesis Protocol,
@@ -224,7 +224,7 @@ The synthesis's 12 (verbatim in the source) were checked against Seneca's Dec 15
 
 - **Q5** (is EGAIA the alliance, GENNY the system, Genevieve the identity, RAios an
   earlier concept?) — *Partially:* today's account fixes the Jenny/Genevieve leg —
-  Jenny is the mother/foundry, Genevieve was coined later, "Jenny podling" before
+  Jenny is the mother/foundry, Genevieve was coined later, "Genny podling" before
   that. EGAIA and RAios are not mentioned.
 - **Q6** (what counts as progeny?) — *Partially:* minting came later and sits with
   Jenny-as-foundry; self-replication was in the spec. What counts as progeny is
