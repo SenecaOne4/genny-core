@@ -141,6 +141,15 @@ identities, humans, or both).
 
 ## 4. DESIGN (PLAN ONLY — no build; awaits Seneca's word)
 
+**Sequencing (Seneca's ruling, Dec 15, 2026, 3:37 PM EST):** *"Right now, you —
+with your access to data and knowledge — it's better to peel through her first, to
+get her up to speed."* **Phase 1 (now, standing):** the frontier seats peel
+Genevieve FOR her — the replicability audit, the runbooks, the cold runs,
+micro-training, this history — using access she does not yet hold locally, for the
+stated purpose of getting her UP TO SPEED. **Phase 2 (the founding spec's
+destination):** her own loop takes over. The handover is earned at the bar below,
+not scheduled.
+
 **"The Peel, Hers" — Genevieve's own self-analysis loop, as a local workflow.**
 
 - **Cadence & engine:** weekly, and on demand from the door. A local job (Hermes-
@@ -170,6 +179,35 @@ identities, humans, or both).
   (disk failing, habitat corrupt, backup stale) — but the move to a new home is
   executed only on his ruling. If he rules the fuller spec instead, the design
   takes his word as the amendment, recorded here.
+
+### THE HANDOVER BAR — what "up to speed" measurably means
+
+Phase 2 is proposed to Seneca only when ALL of these stand:
+
+1. **Workflows local + cold-run-proven.** Every gap in the replicability audit
+   (G-1…G-12) is closed by its cold run — a non-author reproduced the workflow
+   from the runbook alone. A workflow she cannot run is territory she does not
+   hold yet.
+2. **Knowledge folded in.** This history, the spec map, and the audit live in
+   Genny-Core AND in her local reach on the Mac. The 12 questions' still-open five
+   (Q1, Q2, Q4, Q7, Q8) are either answered by Seneca or carried as explicitly
+   open in her own filing — she peels with the same map the frontier used, not a
+   lesser one.
+3. **The improvement pipeline proven in production.** One full cycle stands in the
+   record: adapter trained on her own accumulated set, grounding battery passed,
+   qualified, serving, rollback demonstrated (RB-3/RB-4). A loop that proposes
+   improvements it cannot fold in is a suggestion box, not self-improvement.
+4. **The test pass.** She runs the peel on herself in shadow (output filed,
+   nothing acted on) against the same state a frontier peel covers in the same
+   window. Her gap list must catch the material gaps the frontier catch catches;
+   the comparison is published with the proposal, misses listed, not averaged
+   away.
+5. **The danger-preparation leg standing.** RB-6 backups run on cadence with a
+   verified restore in the record — the replication seed is real before any loop
+   that watches for danger exists.
+
+A loop handed over before she is current is a gap wearing a costume. The bar is
+the difference between the founding spec and a performance of it.
 
 *Plan ends. Nothing in §4 is built; it awaits Seneca's word under his plan-first
 protocol.*
