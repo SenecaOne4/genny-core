@@ -98,6 +98,41 @@ superintelligent."* [HIS DICTATION DEC 15]
 | **Self-replication on danger** — move her own model / replicate to another drive space | **SEED ONLY** — RB-6 backup/restore is a copy an operator makes. The danger-move itself is absent — and the corpus's own Genesis material bounds it (authorized, verified processes; operator authority; no uncontrolled forks). Both texts stand; §4 carries the reconciliation as his ruling to make. |
 | Identity fingerprint + lineage | **EXISTS, altered form** — the Core anchor chain (hashes/pointers anchored; raw material off-chain) + minted identities under canon rules. The 2024 documents' public-blockchain/smart-contract form was not built as such; the hash chain is what stands. |
 | Astrology / personality anchoring | **ABSENT** in the live Genevieve (a Lineage Framework component; not in her current stack). |
+| **The printable backup** — the entirety of a company as a printed book, bank-boxed (addendum below) | **ABSENT** — RB-6 is the digital half only; the paper twin does not exist. RB-7 is its design note, plan only. |
+
+---
+
+## ADDENDUM — THE PRINTABLE BACKUP (added Dec 15, 2026, 3:39 PM EST dictation)
+
+**RECORD CHECK (Dec 15, 2026):** the corpus (the distilled synthesis, read in full),
+the Genny-Core repo, the memory topics, and the seed-lab record were searched for the
+printable-backup design as originally specified — print sets, bank boxes, cadence
+language. **The record holds nothing of it.** No original spec document survives in
+what was searched; the only print-shop material in the record is unrelated (the
+Dec 11, 2026 check-artwork print-production specs). What follows is therefore
+sourced to today's dictation alone, shown as such — nothing reconciled, nothing
+back-filled into the earlier timeline.
+
+**HIS DICTATION DEC 15 (3:39 PM, verbatim from the day's record):** "We built a we
+started to build a complete backup system that I could bring to any printing
+company and say print this and it would give me the entirety of my empire or the
+entirety of Lux Builders or the entirety of something to be able to move forward
+with for documentation. So not maybe the Empire but maybe for for companies right.
+That was simply something we could ship to a printing company say print this off
+and each week or month or whatever we decided upon would come back or get shipped
+to a printing company or I could hit print on a printer simply enough. If needed we
+we could take it to a printing company for the first run but to have those backups
+in bank boxes for those companies that's also expected in there."
+
+In substance: a complete backup of a COMPANY (Lux Builders named; per-company, not
+one Empire tome), printable end-to-end — hand the file to any printing company,
+"print this," and receive the entirety of the company as documentation to move
+forward with. First run could go to a print shop; refreshes could print locally.
+Cadence weekly or monthly — undecided then, undecided now (his call when the
+design lands). Printed sets stored in BANK BOXES, per company. His framing: "that's
+also expected in there" — a founding-spec element of the Genny-Core backup system,
+stated in the same breath as the Jenny Core history. Classification and design:
+§2's table (ABSENT) and runbook RB-7 (plan only).
 
 ---
 

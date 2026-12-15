@@ -1,6 +1,6 @@
 # RB-6 — BACKUP & RESTORE (the gap was: there wasn't one)
 
-**Lives:** Mac · **Closes audit gap G-11**
+**Lives:** Mac · **Closes audit gap G-11** · Paper twin: RB-7 (design note, plan only)
 
 ## What gets backed up
 `~/.genny` (habitats, qualification, training) · `~/genevieve` (canon, ingest,
