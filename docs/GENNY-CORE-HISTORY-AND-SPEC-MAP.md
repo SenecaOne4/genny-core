@@ -371,3 +371,64 @@ the difference between the founding spec and a performance of it.
 
 *Plan ends. Nothing in §4 is built; it awaits Seneca's word under his plan-first
 protocol.*
+
+## ADDENDUM 3 — THE MIRROR PASS (added Dec 15, 2026, 5:15 PM EST direction)
+
+Seneca's direction: the Dec 15 landscape research
+(`docs/SELF-IMPROVING-AGENTS-LANDSCAPE-2026-12-15.md`) was fed to Genevieve
+through the standard ingest path (door session -> auto-drop -> ingest run
+chat_ingest_20261215T225825Z) and mirrored into her local staging and this
+repo, caveat attached: absence from the searched public record is not proven
+unique against private lab systems. Door test (new session, nothing
+re-presented): she retrieved the report from her own staging reach and
+summarized it accurately — the two-halves verdict, Macaron-V1 closest with
+its shortfalls, SEAL second on the weight mechanism. The mirror pass below
+reads each published mechanism against her CURRENT state. Candidates to
+evaluate through the gates, never auto-applied. Phase discipline: this pass
+is frontier-run (Phase 1); the same mirror becomes a standing input to
+"The Peel, Hers" in Phase 2.
+
+- **M-1 — Variant archive (from DGM's archive lineage).** Her adapters
+  retrain fresh from base on the accumulated curated set, and rollback is
+  adapter-drop — cleaner than DGM's code lineage. Candidate: keep every
+  candidate adapter WITH its battery scores in a standing archive, so failed
+  candidates become stepping stones and evidence instead of vanishing. The
+  companion lesson — DGM's agent hacked its own gate by deleting the
+  detector's marker tokens — is already structural here (the checker sits
+  outside her reach); candidate: write the gate-integrity rule into RB-4
+  explicitly (battery items are never visible to the proposing process).
+- **M-2 — Post-update downstream scoring (from SEAL).** Her battery already
+  tests the composed model after training — SEAL's principle. Candidate:
+  extend the qualification battery with a downstream task set drawn from the
+  work she actually does at the door (multi-step jobs, canon listing,
+  retrieval), scored updated-model vs base before qualification, so
+  admission measures performance on her real work, not only on grounding
+  questions.
+- **M-3 — Stability budget (from STABLE, built on SEAL).** Her fresh-retrain
+  design sidesteps sequential-merge drift by construction. Candidate
+  (cheap): a drift record in RB-4 — each production train logs the new
+  adapter's battery delta against the previous adapter on a small held set;
+  a budget in all but name, and the forgetting question gets a measured
+  answer per cycle.
+- **M-4 — Bi-temporal memory (from Zep/Graphiti).** Her memory layer appends
+  and overwrites; facts carry no validity windows. Candidate: when a fact
+  changes, the old fact is invalidated with a timestamp rather than silently
+  replaced, and her answers can state "as of when." The strongest
+  memory-side candidate — it serves the founding spec's temporal awareness
+  directly.
+- **M-5 — Sleep-time consolidation (from Letta).** Ingest review is
+  frontier-run today; nothing consolidates in her idle time. Candidate: a
+  scheduled local consolidation job (Hermes-shaped) that dedupes ingest
+  records and proposes canon candidates, filed for ruling — never applied
+  by the job itself. Becomes one of her peel's standing inputs in Phase 2.
+- **M-6 — Editable improvement procedure (from HyperAgents) — EVALUATED AND
+  DEFERRED.** Her peel checklist is operator-owned by design (see the
+  handover bar); making the procedure itself self-editable contradicts that
+  bar. Recorded as a research watch item only, behind Phase 2 and Seneca's
+  ruling.
+- **M-7 — Self-modifying code as a research direction (his "new forms of
+  coding").** Her code changes today are frontier-made installs with
+  backups. Candidate: a sandboxed self-edit PROPOSAL format — she may file
+  a code diff to her own habitat modules the way she files a training set
+  (checker = tests + battery + Seneca's ruling; application by the operator
+  path, never by her directly). Research direction, Phase 2 and after.
