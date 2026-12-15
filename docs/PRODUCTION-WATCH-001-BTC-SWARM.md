@@ -89,3 +89,30 @@ Design, plan-first per protocol:
 
 Build awaits the desk's word as a fleet addition; this audit is its worked
 example and its charter draft in one.
+
+
+## Addendum — the Hunter seat's reconciliation (Dec 15, 2026, 5:11 PM EST)
+
+The BTC desk verified the audit's numbers firsthand and returned one
+reconciliation, folded here so the watch cites the right records from now on:
+
+- The 3 non-evidence closes (−$22.67) are located in the Live Attempts stream
+  (`paper/live-attempts.jsonl`): LA-H1 −$8.2205, LA-H2 −$8.2205, LA-H3 −$6.2253,
+  all stopped out Dec 15. The morning's G-3 ledger v1 scanned a narrower source
+  set (predictions + seneca-agents + state) and read 0 closed; the desk has
+  since closed that gap. No contradiction — different source sets.
+- **The canonical per-card ledger is now `paper/card-live-ledger.json`**, built
+  by paper_monitor's `build_card_live_ledger()` every run (updated Dec 15,
+  21:41Z): 8 cards, 3 closed (−$22.6663 SB), 8 open; sources itemized —
+  forward_live 0 records, live_attempts 3 closed / 5 open, seneca_agents 2 open,
+  predictions 509 records / 0 closes, oddball 1 open. The v1
+  `live-trade-ledger.json/.jsonl` is the narrower morning build and is NOT to be
+  cited for close counts.
+- Evidence class, per Seneca's Dec 15 ruling as recorded in that file: the
+  Money Gate counts only the enrolled forward cohort's positive-SB closes from
+  forward-live.jsonl — currently 0 records, 0 closes, 0 of 5. The live-attempts
+  closes are explicitly not counted (separate book). Champion positive closes:
+  0, reported separately.
+
+The audit's headline is unchanged: 1,624 promotions, 0 closes in the book the
+gate counts.
