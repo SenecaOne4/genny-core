@@ -26,10 +26,11 @@ assistant/chatgpt/gpt → assistant; genevieve → genevieve; system; tool.
 1. Confirm the drop exists: `ls -lt ~/genevieve/ingest/chats | head` — the newest
    `chat_*.txt` is the input. Read it once, whole: if anything in it is a private-mode
    conversation, STOP and report (see above).
-2. Run the ingester: `python3 ~/genevieve/ingest_chats.py --help` and follow its own
-   interface (it is argparse-based and self-documenting; point it at the chats
-   directory). **Cold-run duty:** the operator who runs this first writes the exact
-   working invocation back into this step — a runbook that grows its own missing line.
+2. Run the ingester. **Working invocation (written back Dec 15, 2026, per the
+   cold-run duty — first used for the landscape-research feed):**
+   `python3 ~/genevieve/ingest_chats.py --root /Users/seneca/genevieve`
+   (the only argument is --root; it scans the whole corpus including
+   ingest/chats and writes its run under staging/reports/chat_ingest_<stamp>/).
 3. Review the output: `python3 ~/genevieve/review_latest_ingest.py` — read what the
    ingest extracted (decisions, intents, canon candidates) and check it against the
    source transcript. Ingest output is a proposal, not canon.
