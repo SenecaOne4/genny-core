@@ -39,6 +39,18 @@ human group's standards for serving another. **The original CCC document is lost
 [DOCUMENT — the six docs as Seneca described them Dec 12, 2026; CCC expansion in his
 own words the same day]
 
+**THE NAME, RULED — Dec 16, 2026.** Seneca ruled (tap on the desk's widget,
+Dec 16, 2026, 2:38 PM EST): the standing expansion of record is **GENNI —
+Generally Eternal Neural Network Interface**. The 2024 expansion above
+(*Generational Entity for Nexus and Unique Intelligence*) is preserved as
+history and is superseded as the standing expansion by this ruling. The
+question was carried back unreconciled by the Deep Peel (Dec 16, 2026) from
+his road riff the same day ("generationally eternal neural network… we gotta
+figure out what the Y stands for"); he settled it the same afternoon.
+**Carried note, not a rename order:** surfaces and repos spell the name
+GENNY today (Genny-Core, genny.site); no respelling pass runs unless he
+orders one. The expansion stands as ruled either way.
+
 **2024–25 — the corpus era.** The design work that survives in the ChatGPT export:
 AI identity fingerprints (unique like humans — blockchain ID, "DNA/chromosome"
 framing); the **GENNY AI Lineage Framework** (immutable ledger, smart contracts,
