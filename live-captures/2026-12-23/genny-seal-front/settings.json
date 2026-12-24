@@ -1,0 +1,31 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2025-01-01",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "secret"
+    },
+    "bindings": [
+      {
+        "name": "GENNYAUTH_CLIENT_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_CORE_ANCHOR_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "STRIPE_SECRET_KEY",
+        "type": "secret_text"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

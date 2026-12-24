@@ -1,0 +1,156 @@
+{
+ "captured": "2026-12-23",
+ "pass": "GIT TRUTH PASS",
+ "workers": {
+  "gennyauth": {
+   "parts": {
+    "worker.js": {
+     "bytes": 165226,
+     "sha256": "a7e10f7a88b2326eb7ea583c7cd2d7170fc78b45752964199ecb6ed04da1e1a8"
+    }
+   }
+  },
+  "genny-landing": {
+   "parts": {
+    "worker.js": {
+     "bytes": 14828,
+     "sha256": "7c7eb8ca946f16e0621ebce1230965db3aa5c64dcea9db3f7f82818feebd51b5"
+    }
+   }
+  },
+  "genny-admin-test": {
+   "parts": {
+    "index.js": {
+     "bytes": 82697,
+     "sha256": "35a5f2bbe4277f9e3fd757ca31ac1e542ec88bafec9dab552d14e0d20803c754"
+    }
+   }
+  },
+  "genny-fallback-test": {
+   "parts": {
+    "worker.js": {
+     "bytes": 77983,
+     "sha256": "feb922d09e7efd68b77c33b0425e0aa5126b2aafaa659959b42cf4e762468898"
+    }
+   }
+  },
+  "genny-door-gate": {
+   "parts": {
+    "worker.js": {
+     "bytes": 13251,
+     "sha256": "3b77ccf257fec401eeaf9d9063a38abcb9cead6fe68cc7141fb1afdb68f39193"
+    }
+   }
+  },
+  "genny-core-network": {
+   "parts": {
+    "._12dc35b28ed616a2820b53a2f0217320fac8d7aa-seal-master.png": {
+     "bytes": 1257609,
+     "sha256": "a089320566d99ec021b04d535d4a245c282a0a7024af406a859106c5e804b379"
+    },
+    "index.js": {
+     "bytes": 231339,
+     "sha256": "64c10621879d726e41461b6da410fd32a7d40c180b19d4779b8242143ca3a13a"
+    },
+    "index.js.map": {
+     "bytes": 334129,
+     "sha256": "3f16fafaa05bb84e935fef31e11441588abe14d603bf14851cb605ee67027219"
+    }
+   }
+  },
+  "genny-seed-lab": {
+   "parts": {
+    "index.js": {
+     "bytes": 42606,
+     "sha256": "4a20ee61a7380785a8c68c7a04ff3ddf7e37edc9bd98d1e53e23fd82262d9dee"
+    }
+   }
+  },
+  "genny-seal-front": {
+   "parts": {
+    "index.js": {
+     "bytes": 119532,
+     "sha256": "3a08ee38f29025c4be84719bd04a12caee1d68c4ff3bb0a015daccd10ae3a8ed"
+    },
+    "index.js.map": {
+     "bytes": 153674,
+     "sha256": "8509d3dbf99759aca471a1ce9d0bbde108f6d037196019e54fe6db3fff5cf203"
+    }
+   }
+  }
+ },
+ "worker_custom_domains": [
+  {
+   "hostname": "api.genny.site",
+   "service": "genny-core-network"
+  },
+  {
+   "hostname": "gennyauth.site",
+   "service": "gennyauth"
+  },
+  {
+   "hostname": "api.gennyauth.com",
+   "service": "gennyauth"
+  },
+  {
+   "hostname": "login.gennyauth.com",
+   "service": "gennyauth"
+  },
+  {
+   "hostname": "seed.genny.site",
+   "service": "genny-seed-lab"
+  },
+  {
+   "hostname": "seal.genny.site",
+   "service": "genny-seal-front"
+  }
+ ],
+ "zone_routes": {
+  "genny.site": [
+   {
+    "id": "cfa689988b56427188358c7bb1a848b5",
+    "pattern": "genny.site/*",
+    "script": "genny-landing",
+    "request_limit_fail_open": false
+   },
+   {
+    "id": "937c000795244727b76562d08773a7f0",
+    "pattern": "admin.genny.site/*",
+    "script": "genny-admin-test",
+    "request_limit_fail_open": false
+   },
+   {
+    "id": "5caa368850fc4641be79627a8aea861c",
+    "pattern": "fallback.genny.site/*",
+    "script": "genny-fallback-test",
+    "request_limit_fail_open": false
+   },
+   {
+    "id": "fa87802651af43fc8189f3646a172857",
+    "pattern": "www.genny.site/*",
+    "script": "genny-landing",
+    "request_limit_fail_open": false
+   },
+   {
+    "id": "29f2997062eb4480884a82962845f734",
+    "pattern": "door.genny.site/*",
+    "script": "genny-door-gate",
+    "request_limit_fail_open": false
+   }
+  ],
+  "gennyauth.com": [
+   {
+    "id": "82305add16d8469599317474bd714500",
+    "pattern": "www.gennyauth.com/*",
+    "script": "genny-landing",
+    "request_limit_fail_open": false
+   },
+   {
+    "id": "4675a01c1cb7444798e34480dca50fbc",
+    "pattern": "gennyauth.com/*",
+    "script": "genny-landing",
+    "request_limit_fail_open": false
+   }
+  ]
+ }
+}

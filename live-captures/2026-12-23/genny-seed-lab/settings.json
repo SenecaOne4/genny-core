@@ -1,0 +1,63 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2026-09-05",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "version_upload"
+    },
+    "bindings": [
+      {
+        "name": "ALLOWED_GOOGLE_EMAILS",
+        "text": "senecaone4@gmail.com",
+        "type": "plain_text"
+      },
+      {
+        "database_id": "7b1d00d5-9d4e-464b-95a7-1875a7caea48",
+        "id": "7b1d00d5-9d4e-464b-95a7-1875a7caea48",
+        "name": "DB",
+        "type": "d1"
+      },
+      {
+        "environment": "production",
+        "name": "GENNY_AUTH_SERVICE",
+        "service": "gennyauth",
+        "type": "service"
+      },
+      {
+        "name": "OIDC_CLIENT_ID",
+        "text": "genny-seed-lab",
+        "type": "plain_text"
+      },
+      {
+        "name": "OIDC_CLIENT_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "OIDC_ISSUER",
+        "text": "https://login.gennyauth.com",
+        "type": "plain_text"
+      },
+      {
+        "name": "OIDC_REDIRECT_URI",
+        "text": "https://seed.genny.site/auth/callback",
+        "type": "plain_text"
+      },
+      {
+        "name": "SEED_AGENT_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "SESSION_SIGNING_KEY",
+        "type": "secret_text"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

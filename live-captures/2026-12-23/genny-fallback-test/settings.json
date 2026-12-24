@@ -1,0 +1,32 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "AI",
+        "project": "\u003ccatalog\u003e",
+        "type": "ai"
+      },
+      {
+        "name": "FALLBACK_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "VENICE_API_KEY",
+        "type": "secret_text"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

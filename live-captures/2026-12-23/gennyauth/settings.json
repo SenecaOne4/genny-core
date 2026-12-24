@@ -1,0 +1,92 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2026-08-09",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "ASSERTION_TTL_SECONDS",
+        "text": "300",
+        "type": "plain_text"
+      },
+      {
+        "name": "AUDIENCE",
+        "text": "genny-core",
+        "type": "plain_text"
+      },
+      {
+        "name": "AUTH_PUBLIC_ORIGIN",
+        "text": "https://login.gennyauth.com",
+        "type": "plain_text"
+      },
+      {
+        "name": "AUTH_SIGNING_KID",
+        "type": "secret_text"
+      },
+      {
+        "name": "AUTH_SIGNING_PRIVATE_JWK",
+        "type": "secret_text"
+      },
+      {
+        "name": "AUTH_SIGNING_PUBLIC_JWK",
+        "type": "secret_text"
+      },
+      {
+        "name": "BOOTSTRAP_ADMIN_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "CHALLENGE_TTL_SECONDS",
+        "text": "120",
+        "type": "plain_text"
+      },
+      {
+        "name": "CORE_REGISTRATION_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "database_id": "9c80422d-292d-4d9b-9e05-74e5ec60210e",
+        "id": "9c80422d-292d-4d9b-9e05-74e5ec60210e",
+        "name": "DB",
+        "type": "d1"
+      },
+      {
+        "name": "GOOGLE_OAUTH_CLIENT_ID",
+        "type": "secret_text"
+      },
+      {
+        "name": "GOOGLE_OAUTH_CLIENT_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "GOOGLE_OAUTH_REDIRECT_URI",
+        "type": "secret_text"
+      },
+      {
+        "name": "GOOGLE_OIDC_REDIRECT_URI",
+        "text": "https://login.gennyauth.com/v1/oidc/google/callback",
+        "type": "plain_text"
+      },
+      {
+        "name": "IDENTITY_ROOT_PRINCIPAL_ID",
+        "text": "seneca",
+        "type": "plain_text"
+      },
+      {
+        "name": "ISSUER",
+        "text": "https://login.gennyauth.com",
+        "type": "plain_text"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

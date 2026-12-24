@@ -1,0 +1,57 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2024-11-01",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "secret"
+    },
+    "bindings": [
+      {
+        "database_id": "b2736e56-0ef9-4ece-9bfa-80dd832db281",
+        "id": "b2736e56-0ef9-4ece-9bfa-80dd832db281",
+        "name": "DB",
+        "type": "d1"
+      },
+      {
+        "name": "DOOR_ALLOWED_SUB",
+        "text": "seneca",
+        "type": "plain_text"
+      },
+      {
+        "name": "DOOR_KEY",
+        "type": "secret_text"
+      },
+      {
+        "name": "DOOR_OIDC_CLIENT_ID",
+        "text": "genny-door",
+        "type": "plain_text"
+      },
+      {
+        "name": "DOOR_OIDC_CLIENT_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "DOOR_REDIRECT_URI",
+        "text": "https://door.genny.site/auth/callback",
+        "type": "plain_text"
+      },
+      {
+        "name": "DOOR_SESSION_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_AUTH_ISSUER",
+        "text": "https://login.gennyauth.com",
+        "type": "plain_text"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

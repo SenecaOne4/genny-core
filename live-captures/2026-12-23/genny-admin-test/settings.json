@@ -1,0 +1,71 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2026-11-11",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "ADMIN_ALLOWED_SUB",
+        "text": "seneca",
+        "type": "plain_text"
+      },
+      {
+        "name": "ADMIN_AUTH_MODE",
+        "text": "oidc",
+        "type": "plain_text"
+      },
+      {
+        "name": "ADMIN_SESSION_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "ADMIN_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "database_id": "8af043da-922a-4f61-8b8b-87568a7fb2d7",
+        "id": "8af043da-922a-4f61-8b8b-87568a7fb2d7",
+        "name": "DB",
+        "type": "d1"
+      },
+      {
+        "name": "FALLBACK_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_ADMIN_OIDC_CLIENT_ID",
+        "text": "genny-admin-prod",
+        "type": "plain_text"
+      },
+      {
+        "name": "GENNY_ADMIN_OIDC_CLIENT_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_ADMIN_REDIRECT_URI",
+        "text": "https://admin.genny.site/auth/callback",
+        "type": "plain_text"
+      },
+      {
+        "name": "GENNY_AUTH_ISSUER",
+        "text": "https://login.gennyauth.com",
+        "type": "plain_text"
+      },
+      {
+        "bucket_name": "openpair-media",
+        "name": "MEDIA",
+        "type": "r2_bucket"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

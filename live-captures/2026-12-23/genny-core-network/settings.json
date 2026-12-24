@@ -1,0 +1,72 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2026-08-08",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "class_name": "AnchorLedgerObject",
+        "name": "ANCHOR_LEDGER",
+        "namespace_id": "035d04755a9745069cf9552edc9b22ca",
+        "type": "durable_object_namespace"
+      },
+      {
+        "name": "GENNY_AUTH_CORE_REGISTRATION_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_AUTH_URL",
+        "text": "https://api.gennyauth.com",
+        "type": "plain_text"
+      },
+      {
+        "name": "GENNY_DATA_KEY",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_HABITAT_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_HABITAT_URL",
+        "type": "secret_text"
+      },
+      {
+        "name": "GENNY_OPENPAIR_CLIENT_PRINCIPAL_ID",
+        "text": "openpair-service-prod",
+        "type": "plain_text"
+      },
+      {
+        "name": "GENNY_OPENPAIR_FEDERATION_CONTEXT",
+        "text": "openpair",
+        "type": "plain_text"
+      },
+      {
+        "name": "GENNY_ROOT_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "class_name": "IdentityObject",
+        "name": "IDENTITIES",
+        "namespace_id": "b5e20558d47b4bf6aab6867d550afce7",
+        "type": "durable_object_namespace"
+      },
+      {
+        "class_name": "IdentityRegistryObject",
+        "name": "IDENTITY_REGISTRY",
+        "namespace_id": "d2b8b22d8bd449c18563dc52a0ffea52",
+        "type": "durable_object_namespace"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}
